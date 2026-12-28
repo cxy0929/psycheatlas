@@ -1,0 +1,772 @@
+id,discipline,stage,check_required,suggested_ids,status
+values-clarification,Clinical psychology,Clinical screen,Distinguish values from finite goals,,Awaiting evidence
+validation,Counselling psychology,Clinical screen,Validate experience without endorsing an inference,,Awaiting evidence
+treatment-planning,Clinical psychology,Clinical screen,Shared decisions and reassessment,,Awaiting evidence
+treatment-integrity,Applied behaviour analysis,Clinical screen,Separate adherence from outcome,,Awaiting evidence
+trauma-related-guilt,Trauma psychology,Clinical screen,Distinguish perceived responsibility from culpability,,Awaiting evidence
+trauma-informed-care,Trauma psychology,Clinical screen,Principles of service organisation versus a specific treatment,,Awaiting evidence
+trauma-focused-cognitive-behavioural-therapy,Psychotherapy,Clinical screen,Youth population and safe caregiver participation in TF-CBT,,Awaiting evidence
+transdiagnostic-treatment,Psychotherapy,Clinical screen,Shared mechanisms across diagnoses,,Awaiting evidence
+token-economy,Applied behaviour analysis,Clinical screen,Token exchange and contingency criteria,os2-token-economy,Source checked
+therapeutic-silence,Counselling psychology,Clinical screen,Therapeutic intent and cultural context of pauses,,Awaiting evidence
+therapeutic-rupture,Counselling psychology,Clinical screen,Alliance strain versus termination,,Awaiting evidence
+task-analysis,Applied behaviour analysis,Clinical screen,Operationally defined sequential steps,,Awaiting evidence
+stigma,Psychopathology,Clinical screen,Social devaluation versus experienced discrimination,,Awaiting evidence
+solution-focused-brief-therapy,Psychotherapy,Clinical screen,Preferred future and exception questions,,Awaiting evidence
+sensory-hyperreactivity,Child and adolescent clinical psychology,Clinical screen,Sensory response versus diagnostic specificity,,Awaiting evidence
+self-management-support,Rehabilitation psychology,Clinical screen,Long-term self-management and autonomy,,Awaiting evidence
+schema-therapy,Psychotherapy,Clinical screen,Schema origins as theoretical propositions,,Awaiting evidence
+scaling-questions,Counselling psychology,Clinical screen,Purpose of scaling questions versus psychometric measurement,,Awaiting evidence
+safety-planning,Clinical psychology,Clinical screen,Collaborative safety plan components and limits of prediction,,Awaiting evidence
+safety-behaviour,Trauma psychology,Clinical screen,When protective behaviours interfere with inhibitory learning,os2-safety-behaviour,Partial support
+rupture-repair,Counselling psychology,Clinical screen,Alliance repair process and outcomes,,Awaiting evidence
+risk-assessment,Clinical psychology,Clinical screen,Limits of individual risk prediction,,Awaiting evidence
+return-to-work-self-efficacy,Rehabilitation psychology,Clinical screen,Task-specific confidence versus medical readiness,,Awaiting evidence
+response-maintenance,Applied behaviour analysis,Clinical screen,Time and support conditions defining maintenance,,Awaiting evidence
+response-generalisation,Applied behaviour analysis,Clinical screen,Response versus stimulus generalisation,,Awaiting evidence
+relapse-prevention,Clinical psychology,Clinical screen,Recurrence versus a single lapse,,Awaiting evidence
+reflection-of-feeling,Counselling psychology,Clinical screen,Tentative reflection versus interpretation,,Awaiting evidence
+recovery-capital,Addiction psychology,Clinical screen,Personal and community recovery resources,,Awaiting evidence
+psychoeducation,Clinical psychology,Clinical screen,Information versus psychotherapy,,Awaiting evidence
+psychodynamic-psychotherapy,Psychotherapy,Clinical screen,Unconscious and interpersonal processes across schools,,Awaiting evidence
+prompting,Applied behaviour analysis,Clinical screen,Prompt types and independence,,Awaiting evidence
+prompt-fading,Applied behaviour analysis,Clinical screen,Fading schedules versus abrupt removal,,Awaiting evidence
+presenting-problem,Clinical psychology,Clinical screen,Client account versus diagnostic inference,,Awaiting evidence
+premorbid-functioning,Clinical neuropsychology,Clinical screen,Premorbid estimates and uncertainty,,Awaiting evidence
+play-therapy,Psychotherapy,Clinical screen,Age and developmental scope of therapeutic play,os2-play-therapy,Partial support
+perseveration,Clinical neuropsychology,Clinical screen,Perseveration versus chosen repetition,,Awaiting evidence
+permanent-product-recording,Applied behaviour analysis,Clinical screen,Validity of permanent products as proxies,,Awaiting evidence
+percentile-rank,Psychological assessment,Clinical screen,Reference distribution and tie convention,,Awaiting evidence
+paraphrasing,Counselling psychology,Clinical screen,Meaning versus verbatim repetition,,Awaiting evidence
+norm-referenced-interpretation,Psychological assessment,Clinical screen,Representativeness of normative sample,,Awaiting evidence
+multicultural-counselling,Counselling psychology,Clinical screen,Practitioner assumptions and cultural adaptation,,Awaiting evidence
+motivating-operation,Applied behaviour analysis,Clinical screen,Value-altering and behaviour-altering effects,,Awaiting evidence
+moral-injury,Trauma psychology,Clinical screen,Moral distress and diagnostic status,,Awaiting evidence
+momentary-time-sampling,Applied behaviour analysis,Clinical screen,Point samples versus interval scores,,Awaiting evidence
+miracle-question,Counselling psychology,Clinical screen,Preferred future framing,,Awaiting evidence
+mindfulness-based-cognitive-therapy,Psychotherapy,Clinical screen,Recurrence prevention population and evidence limits,,Awaiting evidence
+masking,Child and adolescent clinical psychology,Clinical screen,Observable masking versus inferred motivation,,Awaiting evidence
+interresponse-time,Applied behaviour analysis,Clinical screen,Offset-to-onset convention,,Awaiting evidence
+interpersonal-psychotherapy,Psychotherapy,Clinical screen,Interpersonal problem areas and treatment scope,,Awaiting evidence
+immediacy,Counselling psychology,Clinical screen,Here-and-now relationship focus,,Awaiting evidence
+ideomotor-apraxia,Clinical neuropsychology,Clinical screen,Motor and comprehension exclusions,,Awaiting evidence
+harm-reduction,Addiction psychology,Clinical screen,Person-defined harms and goals,,Awaiting evidence
+group-counselling,Counselling psychology,Clinical screen,Group facilitation versus peer support,,Awaiting evidence
+goal-attainment-scaling,Rehabilitation psychology,Clinical screen,Predefined goal attainment levels,,Awaiting evidence
+gestalt-therapy,Psychotherapy,Clinical screen,Present awareness and theoretical school,,Awaiting evidence
+functional-impairment,Psychopathology,Clinical screen,Impairment versus symptom severity,,Awaiting evidence
+functional-analysis-of-behaviour,Applied behaviour analysis,Clinical screen,Experimental manipulation versus descriptive assessment,,Awaiting evidence
+fear-generalisation,Trauma psychology,Clinical screen,Generalisation gradients and cue similarity,,Awaiting evidence
+family-systems-therapy,Psychotherapy,Clinical screen,Reciprocal processes without causal blame,,Awaiting evidence
+extinction-recall,Trauma psychology,Clinical screen,Recall versus erasure of fear learning,,Awaiting evidence
+existential-therapy,Psychotherapy,Clinical screen,Conceptual scope across existential schools,,Awaiting evidence
+executive-dysfunction,Clinical neuropsychology,Clinical screen,Executive domains and diagnostic specificity,,Awaiting evidence
+errorless-learning,Rehabilitation psychology,Clinical screen,Error minimisation versus guaranteed success,,Awaiting evidence
+double-dissociation,Clinical neuropsychology,Clinical screen,Inference limits of crossed deficits,,Awaiting evidence
+discontinuous-recording,Applied behaviour analysis,Clinical screen,Sampling bias by recording method,,Awaiting evidence
+differential-reinforcement-of-incompatible-behaviour,Applied behaviour analysis,Clinical screen,Physical incompatibility criterion,,Awaiting evidence
+differential-reinforcement-of-alternative-behaviour,Applied behaviour analysis,Clinical screen,Alternative response and reinforcement schedule,,Awaiting evidence
+differential-reinforcement,Applied behaviour analysis,Clinical screen,Whether extinction is required in every variant,,Awaiting evidence
+developmental-cascade,Child and adolescent clinical psychology,Clinical screen,Longitudinal evidence versus causal inference,,Awaiting evidence
+counselling-termination,Counselling psychology,Clinical screen,Continuity of care and endings,,Awaiting evidence
+continuous-recording,Applied behaviour analysis,Clinical screen,Completeness within the observed period,,Awaiting evidence
+constructional-impairment,Clinical neuropsychology,Clinical screen,Constructional impairment and competing explanations,,Awaiting evidence
+congruent-communication,Counselling psychology,Clinical screen,Congruence versus indiscriminate disclosure,,Awaiting evidence
+confabulation,Clinical neuropsychology,Clinical screen,Distorted memory versus deliberate deception,,Awaiting evidence
+collaborative-goal-setting,Counselling psychology,Clinical screen,Shared and measurable goals,,Awaiting evidence
+cognitive-restructuring,Psychotherapy,Clinical screen,Belief evaluation versus forced positivity,,Awaiting evidence
+clinical-supervision,Clinical psychology,Clinical screen,Supervision scope and practitioner competence,,Awaiting evidence
+chaining,Applied behaviour analysis,Clinical screen,Forward versus backward chaining,,Awaiting evidence
+career-counselling,Counselling psychology,Clinical screen,Career decision context,,Awaiting evidence
+behavioural-experiment,Psychotherapy,Clinical screen,Prediction testing versus mere activity,,Awaiting evidence
+behavioural-economics-of-demand,Addiction psychology,Clinical screen,Demand elasticity and substitute availability,,Awaiting evidence
+behavioural-assessment,Applied behaviour analysis,Clinical screen,Contextual measurement and functional inference,,Awaiting evidence
+behaviour-therapy,Psychotherapy,Clinical screen,Behaviour therapy scope across approaches,os2-behaviour-therapy,Partial support
+automatic-reinforcement,Applied behaviour analysis,Clinical screen,Social mediation exclusion,,Awaiting evidence
+attending-behaviour,Counselling psychology,Clinical screen,Cultural variability in attention cues,,Awaiting evidence
+apraxia,Clinical neuropsychology,Clinical screen,Motor and language exclusions for apraxia,,Awaiting evidence
+anosognosia,Clinical neuropsychology,Clinical screen,Domain-specific awareness versus denial,,Awaiting evidence
+aetiology,Psychopathology,Clinical screen,Multiple causal pathways,,Awaiting evidence
+adjustment-to-disability,Rehabilitation psychology,Clinical screen,Participation barriers and adjustment over time,,Awaiting evidence
+active-listening,Counselling psychology,Clinical screen,Reflection versus agreement,os2-active-listening,Partial support
+abstinence-violation-effect,Addiction psychology,Clinical screen,Abstinence violation model and relapse uncertainty,,Awaiting evidence
+abc-recording,Applied behaviour analysis,Clinical screen,Sequence recording versus proof of function,,Awaiting evidence
+visual-field-loss,Clinical neuropsychology,Clinical screen,Visual field deficit versus neglect,,Awaiting evidence
+perpetuating-factors,Clinical psychology,Clinical screen,Maintaining factors versus initial triggers,,Awaiting evidence
+peritraumatic-dissociation,Trauma psychology,Clinical screen,Timing relative to trauma,,Awaiting evidence
+outcome-devaluation,Addiction psychology,Clinical screen,Experimental devaluation versus altered contingency,,Awaiting evidence
+multifinality,Child and adolescent clinical psychology,Clinical screen,Divergent outcomes from similar starting points,,Awaiting evidence
+multi-informant-assessment,Child and adolescent clinical psychology,Clinical screen,Cross-setting informant disagreement,,Awaiting evidence
+mild-cognitive-impairment,Clinical neuropsychology,Clinical screen,Functional independence and variable progression,,Awaiting evidence
+incentive-salience,Addiction psychology,Clinical screen,Cue-triggered wanting versus pleasure,,Awaiting evidence
+hedonic-impact,Addiction psychology,Clinical screen,Liking versus motivational pursuit,,Awaiting evidence
+habitual-action,Addiction psychology,Clinical screen,Sensitivity to outcome devaluation,,Awaiting evidence
+goal-directed-action,Addiction psychology,Clinical screen,Outcome knowledge and current valuation,,Awaiting evidence
+five-ps-formulation,Clinical psychology,Clinical screen,Five components and revisability,,Awaiting evidence
+equifinality,Child and adolescent clinical psychology,Clinical screen,Different developmental pathways converging,,Awaiting evidence
+environmental-facilitator,Rehabilitation psychology,Clinical screen,Context and participation support,,Awaiting evidence
+environmental-barrier,Rehabilitation psychology,Clinical screen,Context-dependent access limitation,,Awaiting evidence
+derealisation,Psychopathology,Clinical screen,Environmental unreality and reality testing,os2-derealisation,Partial support
+depersonalisation,Psychopathology,Clinical screen,Detachment from self and reality testing,os2-depersonalisation,Partial support
+contingency-management,Addiction psychology,Clinical screen,Observable target and contingent consequence,,Awaiting evidence
+assent-withdrawal,Applied behaviour analysis,Clinical screen,Assent versus legal consent,,Awaiting evidence
+agnosia,Clinical neuropsychology,Clinical screen,Modality-specific recognition and intact sensation,,Awaiting evidence
+acute-stress-disorder,Trauma psychology,Clinical screen,"DSM duration, exposure and impairment criteria",,Awaiting evidence
+withdrawal,Addiction psychology,Clinical screen,Withdrawal versus craving and dependence,os2-withdrawal,Partial support
+whole-interval-recording,Applied behaviour analysis,Clinical screen,Whole-interval underestimation conditions,,Awaiting evidence
+vocational-rehabilitation,Rehabilitation psychology,Clinical screen,Employment retention and access,,Awaiting evidence
+vicarious-traumatisation,Trauma psychology,Clinical screen,Cumulative belief changes versus acute distress,,Awaiting evidence
+unconditional-positive-regard,Counselling psychology,Clinical screen,Acceptance of person versus approval of conduct,os2-unconditional-positive-regard,Source checked
+transference,Psychotherapy,Clinical screen,Relationship expectations and school-specific meaning,os2-transference,Partial support
+tolerance,Addiction psychology,Clinical screen,Reduced response versus higher dose for same effect,os2-tolerance,Partial support
+therapeutic-self-disclosure,Counselling psychology,Clinical screen,Client benefit and boundary implications,,Awaiting evidence
+therapeutic-boundaries,Counselling psychology,Clinical screen,Professional boundaries and power,,Awaiting evidence
+symptom-validity,Clinical neuropsychology,Clinical screen,Report credibility versus deception inference,,Awaiting evidence
+supported-employment,Rehabilitation psychology,Clinical screen,Competitive work and ongoing support,,Awaiting evidence
+substance-use-disorder,Addiction psychology,Clinical screen,Classification framework and impairment threshold,os2-substance-use-disorder,Partial support
+structured-clinical-interview,Clinical psychology,Clinical screen,Standardisation versus clinical judgement,,Awaiting evidence
+spaced-retrieval,Rehabilitation psychology,Clinical screen,Intervals and retention evidence,,Awaiting evidence
+secondary-traumatic-stress,Trauma psychology,Clinical screen,Indirect exposure versus diagnostic criteria,,Awaiting evidence
+response-rate,Applied behaviour analysis,Clinical screen,Response count per observation time,,Awaiting evidence
+response-prevention,Psychotherapy,Clinical screen,Response prevention in exposure-based therapy,,Awaiting evidence
+reliable-change-index,Clinical psychology,Clinical screen,Reliability assumptions and measurement error,reading-97,Awaiting evidence
+protective-factors,Clinical psychology,Clinical screen,Protective associations versus guaranteed prevention,,Awaiting evidence
+prospective-memory-aid,Rehabilitation psychology,Clinical screen,External cue and prospective intention,,Awaiting evidence
+prosopagnosia,Clinical neuropsychology,Clinical screen,Developmental and acquired forms,,Awaiting evidence
+predisposing-factors,Clinical psychology,Clinical screen,Vulnerability versus inevitability,,Awaiting evidence
+precipitating-factors,Clinical psychology,Clinical screen,Onset timing versus causal attribution,,Awaiting evidence
+person-centred-therapy,Psychotherapy,Clinical screen,Rogerian conditions and scope,os2-person-centred-therapy,Source checked
+performance-validity,Clinical neuropsychology,Clinical screen,Task validity versus intentional underperformance,,Awaiting evidence
+partial-interval-recording,Applied behaviour analysis,Clinical screen,Partial-interval overestimation conditions,,Awaiting evidence
+neurodiversity,Child and adolescent clinical psychology,Clinical screen,Descriptive variation versus advocacy framework,,Awaiting evidence
+latency-recording,Applied behaviour analysis,Clinical screen,Specified start cue and response onset,,Awaiting evidence
+internalising-difficulties,Child and adolescent clinical psychology,Clinical screen,Internal distress and informant bias,,Awaiting evidence
+incentive-sensitisation-theory,Addiction psychology,Clinical screen,Wanting versus liking as a theoretical distinction,reading-151,Awaiting evidence
+functional-behaviour-assessment,Applied behaviour analysis,Clinical screen,Correlational versus experimental evidence,,Awaiting evidence
+externalising-difficulties,Child and adolescent clinical psychology,Clinical screen,Broad dimension versus diagnosis,,Awaiting evidence
+event-recording,Applied behaviour analysis,Clinical screen,Discrete response definition,,Awaiting evidence
+empathy,Counselling psychology,Clinical screen,Perspective taking versus emotional resonance,os2-empathy,Source checked
+duration-recording,Applied behaviour analysis,Clinical screen,Episode duration versus session total,,Awaiting evidence
+dimensional-classification,Psychopathology,Clinical screen,Continuous severity versus category assignment,,Awaiting evidence
+differential-reinforcement-of-other-behaviour,Applied behaviour analysis,Clinical screen,Omission interval or momentary criterion,,Awaiting evidence
+differential-reinforcement-of-low-rates,Applied behaviour analysis,Clinical screen,Rate reduction versus elimination,,Awaiting evidence
+differential-diagnosis,Clinical psychology,Clinical screen,Alternatives and potential co-occurrence,,Awaiting evidence
+diathesis-stress-model,Psychopathology,Clinical screen,Interaction model versus deterministic account,os2-diathesis-stress-model,Source checked
+cue-reactivity,Addiction psychology,Clinical screen,Cue-linked changes and specificity,reading-151,Awaiting evidence
+craving,Addiction psychology,Clinical screen,Subjective urge versus observed action,,Awaiting evidence
+countertransference,Psychotherapy,Clinical screen,Historical versus broader countertransference definitions,,Awaiting evidence
+core-beliefs,Clinical psychology,Clinical screen,Core beliefs versus automatic thoughts,,Awaiting evidence
+compensatory-strategy,Rehabilitation psychology,Clinical screen,Compensation versus restitution,,Awaiting evidence
+comorbidity,Psychopathology,Clinical screen,Concurrent versus lifetime comorbidity,os2-comorbidity,Source checked
+collateral-information,Clinical psychology,Clinical screen,"Privacy, consent and collateral sources",,Awaiting evidence
+cognitive-rehabilitation,Rehabilitation psychology,Clinical screen,Restorative versus compensatory aims,,Awaiting evidence
+clinically-significant-change,Clinical psychology,Clinical screen,Clinical cutoffs versus reliable change,reading-97,Awaiting evidence
+categorical-classification,Psychopathology,Clinical screen,Classification thresholds and within-class variation,,Awaiting evidence
+case-formulation,Clinical psychology,Clinical screen,Revisable hypotheses versus diagnosis,,Awaiting evidence
+behavioural-activation,Psychotherapy,Clinical screen,"Activity scheduling, avoidance and reinforcement",,Awaiting evidence
+baseline-measurement,Applied behaviour analysis,Clinical screen,Baseline stability and descriptive limits,,Awaiting evidence
+base-rate,Psychological assessment,Clinical screen,Time frame and reference population,,Awaiting evidence
+anxiety-disorders,Psychopathology,Clinical screen,"Fear, anxiety and diagnostic boundaries",os2-anxiety-disorders,Source checked
+anterograde-amnesia,Clinical neuropsychology,Clinical screen,New learning versus retrieval of older memories,os2-anterograde-amnesia,Partial support
+alexia,Clinical neuropsychology,Clinical screen,Acquired reading loss versus developmental difficulty,,Awaiting evidence
+agraphia,Clinical neuropsychology,Clinical screen,Motor versus linguistic writing impairment,,Awaiting evidence
+adaptive-functioning,Child and adolescent clinical psychology,Clinical screen,Adaptive functioning across contexts,,Awaiting evidence
+yerkesdodson-law,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workplace-ostracism,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workplace-loneliness,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workplace-incivility,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workplace-bullying,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workfamily-enrichment,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+worked-example-effect,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+wilcoxon-signed-rank-test,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+weird-sampling,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+visual-search,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,reading-30,Awaiting evidence
+visual-cliff,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+virtual-presence,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+violation-of-expectation-paradigm,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+vigilance-decrement,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+vicarious-reinforcement,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-vicarious-reinforcement,Source checked
+veracity,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+undue-influence,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+unconditioned-stimulus,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-unconditioned-stimulus,Source checked
+unconditioned-response,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-unconditioned-response,Source checked
+unconditional-positive-self-regard,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+uncertainty-avoidance,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ultimate-explanation,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+two-factor-theory-of-emotion,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+triangulation,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+transfer-appropriate-processing,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+transactional-model-of-stress-and-coping,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+tip-of-the-tongue-state,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+tinbergens-four-questions,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+third-person-effect,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+theory-of-mind,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+terminal-decline,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+temporal-discounting,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+temperament,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-temperament,Partial support
+technoference,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+team-resilience,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+teacher-expectancy-effect,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+synaptic-pruning,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sympathetic-nervous-system,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-sympathetic-nervous-system,Partial support
+symbolic-play,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sustained-attention,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+suppression-of-thoughts,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+superego,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-superego,Source checked
+sunk-cost-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,reading-41,Awaiting evidence
+summative-assessment,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+suggestibility,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,os2-suggestibility,Partial support
+sublimation,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-sublimation,Source checked
+structured-professional-judgement,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+structuralism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+structural-equation-modelling,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stress-reduction-theory-of-nature,Environmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+strengths-use,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stranger-anxiety,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+story-model-of-juror-decision-making,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stimulusresponse-compatibility,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stimulus-generalisation,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-stimulus-generalisation,Source checked
+stimulus-discrimination,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-stimulus-discrimination,Source checked
+stimulus-control,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+staircase-procedure,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sport-confidence,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+spontaneous-recovery,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-spontaneous-recovery,Partial support
+spiral-of-silence-theory,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+spearman-rank-correlation,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+somatic-nervous-system,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-somatic-nervous-system,Partial support
+somatic-marker-hypothesis,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-presence,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-information-processing-theory-of-communication,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-identity-model-of-collective-action,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-dilemma,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+situated-learning,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+shared-decision-making,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sexual-selection,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sexual-prejudice,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+separation-strategy,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sensitisation,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sense-of-place,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+semantic-network,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-monitoring,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-fulfilling-prophecy,Social psychology,Queued,Check definition and scope against a discipline-specific source,os2-self-fulfilling-prophecy,Partial support
+self-expansion-model,Close relationships,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-esteem,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-concordant-goals,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-compassion,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+scope-of-practice,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+scientific-theory,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+school-refusal,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+school-engagement,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+school-consultation,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+school-connectedness,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+school-climate,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+scarcity-heuristic,Consumer psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+savouring,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+role-overload,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+role-conflict,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+right-to-withdraw,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+retrospective-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+response-to-intervention,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+research-integrity,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+research-deception,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+rescorlawagner-model,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reproducibility,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+repression,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-repression,Partial support
+renewal-effect,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reminiscence-bump,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reinstatement-in-conditioning,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reference-group-effect,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reductionism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reciprocity-norm,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reciprocal-altruism,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reaction-formation,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-reaction-formation,Source checked
+rationalism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+rationalisation,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-rationalisation,Source checked
+quiet-eye,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+quantitising,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+qualitising,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychoticism,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychophysics,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychoneuroimmunology,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychometric-function,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychological-empowerment,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychological-construct-realism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+psychoanalysis,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+proximate-explanation,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+proteus-effect,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+projection,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-projection,Source checked
+problematic-internet-use,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+private-speech,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+privacy,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+priming,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pricequality-heuristic,Consumer psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pretrial-publicity-effect,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+presenteeism,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+preparedness-in-learning,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+preferential-looking,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+prediction-error,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pre-performance-routine,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pragmatic-trial,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+practice-effect,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+practice-based-evidence,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+post-identification-feedback-effect,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+post-hoc-comparison,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+possible-selves,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+positive-peer-reporting,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+positive-behavioural-interventions-and-supports,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+positive-affect,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+population,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,os2-population,Partial support
+polygenic-score,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+political-socialisation,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+political-ideology,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pluralistic-ignorance,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+planning-fallacy,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+plagiarism,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pico-framework,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+phubbing,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+persuasion-knowledge-model,Consumer psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+personal-fable,Adolescent psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+person-situation-interaction,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+person-organisation-fit,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+perma-model,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+peer-victimisation,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+peer-assisted-learning,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+participant-observation,Qualitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parsimony,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parental-investment-theory,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parasympathetic-nervous-system,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parallel-play,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pain-catastrophising,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+oxytocin,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+own-age-bias,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+overshadowing,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+overconfidence-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+outcome-monitoring,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+order-effect,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+optimism,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+operationalism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+open-materials,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+open-data,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+object-relations,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+noradrenaline,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+non-inferiority-trial,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+nomothetic-approach,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+neurogenesis,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+negative-affect,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+need-for-cognition,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+naturenurture-debate,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+nativism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+narrative-analysis,Qualitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mutual-exclusivity-assumption,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+multiverse-analysis,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,reading-252,Awaiting evidence
+multivariate-analysis-of-variance,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+multiple-relationships,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+multiphase-mixed-methods-design,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+multi-tiered-system-of-supports,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+motion-parallax,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+moral-foundations-theory,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+moral-development,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+monism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+moderation,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mode-error,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+minority-influence,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+minimal-important-difference,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mindbody-problem,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+microsystem,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+method-of-loci,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+meta-inference,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mesosystem,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mental-set,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-mental-set,Partial support
+memory-conformity,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+media-multitasking,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+measurement-based-care,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+meansends-analysis,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+meaning-in-life,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mcgurk-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,reading-28,Awaiting evidence
+materialism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mastery-learning,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+marginalisation-strategy,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+macrosystem,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+logistic-regression,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+lineup-fairness,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+life-review,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+life-history-trade-off,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+lexical-access,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+levels-of-analysis,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+left-digit-effect,Consumer psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+leader-member-exchange,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+latin-square-design,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+lateralisation,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-lateralisation,Partial support
+latent-learning,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-latent-learning,Source checked
+latent-inhibition,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+languishing,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+kruskalwallis-test,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+justice,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+jury-deliberation,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+job-insecurity,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+james-lange-theory,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,os2-james-lange-theory,Source checked
+introspection,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+interpretative-phenomenological-analysis,Qualitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+internalised-stigma,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+internal-working-model,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+intelligent-tutoring-system,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+integration-strategy,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+insula,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+insight-problem-solving,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+inhibition-of-return,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+informed-refusal,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+induction,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+inclusive-education,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+incentive-theory,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+illness-behaviour,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+idiographic-approach,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+identity-concealment,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+id,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-id,Source checked
+humanistic-psychology,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hostile-media-effect,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hope-theory,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+honestyhumility,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+holism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hindsight-bias,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-hindsight-bias,Source checked
+higher-order-conditioning,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,os2-higher-order-conditioning,Source checked
+hickhyman-law,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hexaco-model,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+heteronormativity,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hedonic-adaptation,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+health-locus-of-control,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+health-behaviour,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+harking,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,reading-249,Awaiting evidence
+habituation,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gulf-of-execution,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+growth-mindset,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gratitude,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+goodness-of-fit-in-temperament,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+global-neuronal-workspace-theory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gestalt-psychology,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,os2-gestalt-psychology,Partial support
+generation-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+general-adaptation-syndrome,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-socialisation,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-schema-theory,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-role-conflict,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-role,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-nonconformity,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-expression,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gate-control-theory-of-pain,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+garden-path-sentence,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+functionalism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+functional-fixedness,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-functional-fixedness,Source checked
+functional-age,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+friedman-test,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+frequency-dependent-selection,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+free-will,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+formative-assessment,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+foot-in-the-door-technique,Social psychology,Queued,Check definition and scope against a discipline-specific source,os2-foot-in-the-door-technique,Source checked
+fluid-intelligence,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,os2-fluid-intelligence,Partial support
+flow,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+flourishing,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+flashbulb-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-flashbulb-memory,Partial support
+flanker-task,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+figureground-segregation,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+fidelity,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+feature-integration-theory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,reading-30,Awaiting evidence
+fatigue-effect,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+fast-mapping,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+falsification,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+falsifiability,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+false-confession,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+false-belief-task,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+factorial-design,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+facial-feedback-hypothesis,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+fabrication,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+extreme-response-style,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+extinction-burst,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+explanatory-style,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+expertise-reversal-effect,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+exosystem,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+exercise-affective-response,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+exercise-adherence,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+evolutionary-psychology,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,os2-evolutionary-psychology,Partial support
+evolutionary-mismatch,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+event-related-potential,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+etic-and-emic-approaches,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ethnography,Qualitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ethnocentrism,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ethics-review,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ethical-supervision,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+epigenetics,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+environmental-press,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+environmental-identity,Environmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+endocrine-system,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-endocrine-system,Partial support
+enculturation,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+empiricism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+emotional-intelligence,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,os2-emotional-intelligence,Partial support
+emotional-contagion,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+emotion-differentiation,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+emergentism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+emergence,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ego,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+effortreward-imbalance,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+effortful-control,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ecological-validity,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ecological-momentary-assessment,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,reading-219,Awaiting evidence
+ecological-levels-of-intervention,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ecological-fallacy,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+dualism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+dual-process-accounts,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+dual-coding-theory,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+drive-reduction-theory,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+door-in-the-face-technique,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+divided-attention,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+displacement,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-displacement,Source checked
+dishabituation,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+discourse-analysis,Qualitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+discordant-findings,Mixed methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+digital-wellbeing,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+differentiated-instruction,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+deviancy-training,Adolescent psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+determinism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+desirable-difficulties,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+denial,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+deindividuation,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+deferred-imitation,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+defence-mechanisms,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+default-mode-network,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+deduction,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+decision-making-capacity,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+decentration,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+data-retention,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+data-minimisation,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+curriculum-based-measurement,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+curriculum-based-assessment,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+culture-shock,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cultural-tightness-looseness,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cultural-relativism,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cultural-frame-switching,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cultural-display-rules,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+crystallised-intelligence,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cross-race-effect,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+critical-period,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+criterion-referenced-interpretation,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+criterion-contamination,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+credible-interval,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+counterfactual-thinking,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cortisol,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cooperative-play,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conscious-access,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+connectedness-to-nature,Environmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conflict-of-interest,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conditions-of-worth,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conditioned-inhibition,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conceptual-replication,Open science and integrity,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conceptual-definition,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+computerised-adaptive-testing,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+competence,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+community-readiness,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+community-coalition,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+community-capacity,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+commons-dilemma,Environmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+collective-psychological-ownership,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+collective-narcissism,Political psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cognitive-walkthrough,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cognitive-revolution,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cognitive-interview,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+coercion,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+co-rumination,Adolescent psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+co-regulation,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+clinical-equipoise,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+circumplex-model-of-affect,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+chronotype,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+child-directed-speech,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+character-strengths,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+change-deafness,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+centration,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+carryover-effect,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+caregiver-burden,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cannon-bard-theory,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,os2-cannon-bard-theory,Source checked
+bronfenbrenner-ecological-systems-theory,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+blocking,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+big-fishlittle-pond-effect,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+bicultural-identity-integration,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+belief-bias,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+behaviourism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+behavioural-inhibition-system,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+behavioural-approach-system,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+behaviour-setting,Environmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+bayes-theorem,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+autonomic-nervous-system,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-autonomic-nervous-system,Partial support
+automaticity,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+attrition-bias,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+attentional-control-theory,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+attachment-security-priming,Close relationships,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+associationism,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+association-by-contiguity,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+assimilation-strategy,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+asset-based-community-development,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+arousal,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+anticipated-stigma,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+anterior-cingulate-cortex,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+analysis-of-covariance,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+analogical-reasoning,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+altruism,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+algorithm,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-algorithm,Partial support
+alexithymia,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+ageing-in-place,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+affective-valence,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+affective-forecasting,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+advance-organiser,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+advance-knowledge-activation,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+adherence,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+adaptation-in-evolutionary-psychology,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+actuarial-risk-assessment,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+activationsynthesis-hypothesis,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+acquisition-in-conditioning,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+acquiescence-bias,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+acculturation,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+academic-self-concept,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+abduction,Foundations of psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+a-not-b-error,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+workplace-autonomy,Occupational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+updating,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+unconscious-transference,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+two-process-model-of-sleep,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+twin-design,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+transition-planning,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+trait-stability,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stratified-random-sampling,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+stop-signal-task,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+statistical-significance,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-referencing,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+response-shift,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reinvestment-theory,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+rating-of-perceived-exertion,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+rasch-model,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+personenvironment-fit-in-ageing,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+participatory-action-research,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parasocial-relationship,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+parasocial-interaction,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+number-needed-to-treat,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+natural-selection,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+n-back-task,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mean-level-personality-change,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+intersectionality,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+instrumental-activities-of-daily-living,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+inhibitory-control,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+individualised-education-plan,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+imaginary-audience,Adolescent psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+illusory-post-traumatic-growth,Positive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hyperpersonal-model,Cyberpsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gulf-of-evaluation,Human factors,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+go-no-go-task,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+geneenvironment-interaction,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+geneenvironment-correlation,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+eyewitness-identification,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+efficacy,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+effectiveness,Evidence-based practice,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+educational-accommodation,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+dynamic-assessment,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+discriminability,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+decision-criterion,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+curriculum-modification,School psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+criterion-deficiency,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+conditioned-fear,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+community-needs-assessment,Community psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cognitive-flexibility,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+chronosystem,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+athletic-identity,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+athlete-burnout,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+activities-of-daily-living,Ageing and geropsychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+zone-of-proximal-development,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+zero-transfer,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+temporal-summation,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+state-dependent-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+spatial-summation,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+source-monitoring-error,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+source-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-desirability,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+social-buffering,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+simultaneous-lineup,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sexual-orientation,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+serial-position-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sequential-lineup,Forensic and legal psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+separation-anxiety,Child psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+sensitive-period,Developmental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+self-monitoring-trait,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+secondary-appraisal,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+scaffolding,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+role-ambiguity,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+retroactive-interference,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-retroactive-interference,Source checked
+response-bias,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+reconsolidation,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+recency-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+random-sampling,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pseudonymisation,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+prosocial-behaviour,Social psychology,Queued,Check definition and scope against a discipline-specific source,os2-prosocial-behaviour,Partial support
+proactive-interference,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-proactive-interference,Source checked
+primary-appraisal,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+primacy-effect,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+power-distance,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+positive-transfer,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+placebo-effect,Health psychology,Queued,Check definition and scope against a discipline-specific source,os2-placebo-effect,Partial support
+person-job-fit,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+perceived-stress,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+pattern-transfer,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+overjustification-effect,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+organisational-citizenship-behaviour,Industrial and organisational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+nonmaleficence,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+nocebo-effect,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+neuroplasticity,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-neuroplasticity,Partial support
+negative-transfer,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+motor-transfer,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+motor-imagery,Sport and exercise psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+mediation,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+manipulation-check,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+long-term-potentiation,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+locus-of-control,Personality psychology,Queued,Check definition and scope against a discipline-specific source,os2-locus-of-control,Source checked
+limits-of-confidentiality,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+learned-helplessness,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+intrinsic-cognitive-load,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+interoception,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+interdependent-self-construal,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+intelligence,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+independent-self-construal,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hpa-axis,Biological psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+hostile-sexism,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+heritability,Biological psychology,Queued,Check definition and scope against a discipline-specific source,os2-heritability,Partial support
+health-literacy,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+halo-effect,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gestalt-proximity-principle,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gestalt-closure-principle,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+gender-identity,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+floor-effect,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+false-discovery-rate,Statistics,Queued,Check definition and scope against a discipline-specific source,reading-231,Awaiting evidence
+false-consensus-effect,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+extraneous-cognitive-load,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+expectancy-value-theory,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+executive-functions,Educational psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+exaptation,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,reading-353,Awaiting evidence
+evolutionary-by-product,Evolutionary psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+echoic-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+discriminative-stimulus,Learning and behaviour,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+debriefing,Professional ethics,Queued,Check definition and scope against a discipline-specific source,os2-debriefing,Partial support
+cultural-humility,Cultural psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+control-condition,Experimental psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+consolidation,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+congruence,Personality psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+confidentiality,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+compliance,Social psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cohort-study,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+cognitive-bias,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+chunking,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,os2-chunking,Partial support
+ceiling-effect,Psychometrics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+casecontrol-study,Quantitative methods,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+bonferroni-correction,Statistics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+benevolent-sexism,Gender and sexuality,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+beneficence,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+avoidance-motivation,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+autonomy,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+autobiographical-memory,Cognitive psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+assent,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+approach-motivation,Motivation and emotion,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+anonymity,Professional ethics,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+allostatic-load,Health psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence
+adolescent-egocentrism,Adolescent psychology,Queued,Check definition and scope against a discipline-specific source,,Awaiting evidence

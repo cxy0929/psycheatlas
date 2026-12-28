@@ -1,0 +1,120 @@
+first,second,decision,rationale
+absolute-refractory-period,refractory-period,related but distinct,During the absolute phase no stronger stimulus can elicit another spike. The refractory period also includes relative recovery.
+academic-self-concept,self-concept,related but distinct,Academic self-concept concerns perceived academic ability within a broader view of oneself.
+activities-of-daily-living,instrumental-activities-of-daily-living,related but distinct,Eating and dressing are basic activities. Managing transport or finances involves more complex independent living skills.
+actuarial-risk-assessment,risk-assessment,related but distinct,Actuarial assessment uses a specified statistical rule. Other approaches to risk assessment can use structured professional judgement.
+adaptation-in-evolutionary-psychology,evolutionary-psychology,related but distinct,An adaptation is a proposed product of selection. Evolutionary psychology is the field investigating such explanations.
+adjusted-r-squared,coefficient-of-determination,related but distinct,Ordinary R² cannot decrease when predictors are added to the same least-squares model. Adjusted R² penalises model complexity and can decrease.
+affect-in-mental-status-examination,mental-status-examination,related but distinct,Observed affect is one part of a wider examination that also covers thought and cognition.
+affective-organisational-commitment,organisational-commitment,related but distinct,Emotional attachment is one basis of organisational commitment alongside obligation and perceived costs of leaving.
+analysis-of-variance,multivariate-analysis-of-variance,related but distinct,MANOVA tests group differences on a vector of outcomes. Univariate ANOVA addresses one outcome at a time.
+antisocial-personality-disorder,personality-disorder,related but distinct,Antisocial personality disorder is a specific DSM pattern involving disregard for others’ rights within a broader category.
+avoidant-personality-disorder,personality-disorder,related but distinct,Avoidant personality disorder highlights inhibition and sensitivity to rejection within the broader diagnostic family.
+base-rate,base-rate-neglect,related but distinct,A base rate is population information. Base-rate neglect describes underweighting that information in judgement.
+behaviour-therapy,dialectical-behaviour-therapy,related but distinct,DBT combines behavioural change strategies with acceptance and dialectical principles. Behaviour therapy covers a wider family of interventions.
+biopsychosocial-model,biopsychosocial-model-of-disability,related but distinct,"The disability framework applies interacting biological, psychological and social influences to functioning and participation."
+bonding-social-capital,social-capital,related but distinct,Bonding capital concerns ties within close groups. Social capital also includes more distant connections.
+borderline-personality-disorder,personality-disorder,related but distinct,"Borderline personality disorder specifies a pattern involving instability in relationships, self-image and affect within the DSM family."
+bridging-social-capital,social-capital,related but distinct,Bridging capital connects different groups within a wider network of social resources.
+change-talk,mobilising-change-talk,related but distinct,"Mobilising change talk signals commitment, readiness or steps taken beyond simply expressing reasons for change."
+change-talk,preparatory-change-talk,related but distinct,"Preparatory change talk includes desire, ability, reasons or need before a commitment is made."
+clinical-interview,structured-clinical-interview,related but distinct,Structured interviews standardise questions and decision rules. Clinical interviews vary in how much structure they impose.
+codebook-thematic-analysis,thematic-analysis,related but distinct,A codebook organises coding in one family of thematic approaches. Other approaches use more flexible interpretive procedures.
+cognitive-job-crafting,job-crafting,related but distinct,Cognitive crafting changes how work is understood. Job crafting can also change tasks or relationships.
+cognitive-load,cognitive-load-theory,related but distinct,Cognitive load describes demands on working memory. The theory explains how those demands affect learning and instructional design.
+cognitive-load,extraneous-cognitive-load,related but distinct,"Extraneous load arises from demands unnecessary for the learning goal, such as avoidable searching across pages."
+cognitive-load,intrinsic-cognitive-load,related but distinct,Intrinsic load depends on interacting task elements in relation to what the learner already knows.
+cohort-sequential-design,longitudinal-design,related but distinct,A cohort-sequential study follows several overlapping cohorts. A longitudinal study can follow just one.
+common-dyadic-coping,dyadic-coping,related but distinct,"Common coping treats stress as a shared problem tackled jointly, one way partners can respond to stress."
+comprehension-in-situation-awareness,situation-awareness,related but distinct,Comprehension integrates cues into a meaningful picture beyond simply detecting them.
+confirmatory-factor-analysis,factor-analysis,related but distinct,Confirmatory analysis tests a specified factor structure within the broader family of factor models.
+confirmatory-factor-analysis,multigroup-confirmatory-factor-analysis,related but distinct,Multigroup CFA fits models across groups and permits tests of cross-group constraints.
+conflict-resolution,mediation-in-conflict-resolution,related but distinct,Mediation introduces a third party to facilitate resolution. Conflict resolution can also involve direct negotiation.
+consumer-involvement,consumer-situational-involvement,related but distinct,Situational involvement reflects temporary relevance of a purchase rather than enduring interest alone.
+contact-hypothesis,extended-contact-hypothesis,related but distinct,Extended contact concerns knowing about another person’s outgroup friendship. Direct contact involves interaction oneself.
+corrected-itemtotal-correlation,itemtotal-correlation,related but distinct,Including an item in its own total creates part–whole overlap. The corrected correlation removes it from the total.
+deductive-thematic-analysis,thematic-analysis,related but distinct,Deductive thematic work starts from existing theoretical ideas. Thematic analysis can also proceed inductively.
+degrees-of-freedom,freezing-degrees-of-freedom,different senses,Statistical degrees of freedom concern independent information. Freezing degrees of freedom refers to restricting movement during skill acquisition.
+delayed-judgement-of-learning,judgement-of-learning,related but distinct,"A delayed judgement is made after time has elapsed since study, changing the memory cues available."
+delegated-dyadic-coping,dyadic-coping,related but distinct,"Delegated coping involves taking over a partner’s tasks, one specific dyadic response to stress."
+delphi-method,modified-delphi-method,related but distinct,"Modified Delphi designs adapt features of the conventional procedure, for instance by starting with existing items."
+dependent-personality-disorder,personality-disorder,related but distinct,Dependent personality disorder highlights pervasive care-seeking and difficulty acting independently within the broader DSM category.
+differential-item-functioning,nonuniform-differential-item-functioning,related but distinct,Nonuniform item functioning means a group difference varies with the measured trait.
+differential-item-functioning,uniform-differential-item-functioning,related but distinct,Uniform item functioning retains a consistent group advantage across trait levels under the fitted model.
+discord-in-motivational-interviewing,motivational-interviewing,related but distinct,Discord is a relational strain that may arise during motivational interviewing. The method itself aims for collaboration.
+distraction-in-emotion-regulation,emotion-regulation,related but distinct,Distraction redirects attention as one way to influence emotion.
+downward-social-comparison,social-comparison,related but distinct,Downward comparison uses someone perceived as worse off on the relevant dimension.
+dyadic-coping,negative-dyadic-coping,related but distinct,Negative dyadic coping includes hostile or dismissive responses to a partner’s stress.
+dyadic-coping,supportive-dyadic-coping,related but distinct,Supportive coping offers emotional or practical help in response to a partner’s stress.
+emotion-regulation,emotion-regulation-choice,related but distinct,Regulation choice concerns selecting a strategy. Regulation also involves implementing and monitoring it.
+engaging-in-motivational-interviewing,motivational-interviewing,related but distinct,Engaging builds the working relationship on which other motivational interviewing processes depend.
+eta-squared,partial-eta-squared,related but distinct,Eta squared uses total variation as its denominator. Partial eta squared uses the effect and its associated error.
+evidence-based-practice-in-psychology,practice-based-evidence,related but distinct,"Evidence-based practice integrates research, expertise and client context. Practice-based evidence draws on outcomes observed in routine care."
+evoking-in-motivational-interviewing,motivational-interviewing,related but distinct,Evoking elicits the person’s own reasons for change within motivational interviewing.
+exploratory-factor-analysis,factor-analysis,related but distinct,Exploratory factor analysis investigates possible latent structure without specifying every loading in advance.
+external-political-efficacy,political-efficacy,related but distinct,"External political efficacy concerns perceived institutional responsiveness, one aspect of political efficacy."
+factor-analysis,uniqueness-in-factor-analysis,related but distinct,Uniqueness is variance outside the common factors in a factor model.
+false-negative,false-negative-rate,related but distinct,A false negative is one missed case. The false-negative rate divides missed cases by all actual positives.
+false-positive,false-positive-rate,related but distinct,A false positive is one incorrect positive classification. The false-positive rate divides such errors by all actual negatives.
+family-to-work-interference,work-to-family-interference,related but distinct,Family demands can disrupt work and job demands can disrupt family life. Direction matters when measuring interference.
+focusing-in-motivational-interviewing,motivational-interviewing,related but distinct,Focusing establishes a shared direction for a motivational interviewing conversation.
+gender-role,gender-role-conflict,related but distinct,Gender roles are expectations. Conflict arises when those expectations create tension or restrict behaviour.
+gender-role-conflict,role-conflict,related but distinct,Gender role conflict can involve restrictive norms even without incompatible demands from two different roles.
+group-relative-deprivation,relative-deprivation,related but distinct,Group deprivation uses a comparison involving one’s group rather than solely one’s own position.
+health-locus-of-control,locus-of-control,related but distinct,Health locus of control applies control beliefs to health outcomes.
+health-self-efficacy,self-efficacy,related but distinct,Health self-efficacy concerns confidence in performing particular health behaviours.
+heterogeneity-in-meta-analysis,meta-analysis,related but distinct,Heterogeneity concerns variation in underlying effects across studies combined in a meta-analysis.
+histrionic-personality-disorder,personality-disorder,related but distinct,Histrionic personality disorder specifies a DSM pattern of attention seeking and emotional expression within the broader category.
+illusory-post-traumatic-growth,post-traumatic-growth,related but distinct,Perceived growth after adversity can diverge from measured change. The illusory growth hypothesis concerns that discrepancy.
+implicit-motor-adaptation,motor-adaptation,related but distinct,Implicit adaptation is automatic recalibration. Overall task performance can also reflect deliberate strategies.
+incentive-sensitisation-theory,incentive-theory,related but distinct,Incentive theory broadly concerns motivation by incentives. Sensitisation theory specifically proposes heightened cue-triggered wanting after repeated exposure.
+individual-relative-deprivation,relative-deprivation,related but distinct,Individual deprivation evaluates personal disadvantage relative to a comparison standard.
+inductive-thematic-analysis,thematic-analysis,related but distinct,Inductive thematic analysis develops patterns primarily from the data within a broader analytic family.
+internal-political-efficacy,political-efficacy,related but distinct,Internal political efficacy concerns perceived personal capacity to understand and participate in politics.
+judgement-in-the-mental-status-examination,mental-status-examination,related but distinct,Judgement is one domain of the mental status examination concerned with evaluating choices and consequences.
+linking-social-capital,social-capital,related but distinct,Linking capital connects people across differences in formal power or authority.
+longitudinal-measurement-invariance,measurement-equivalence,related but distinct,Longitudinal invariance tests comparability across occasions. Comparable measures across groups need separate evaluation.
+maintenance-self-efficacy,self-efficacy,related but distinct,Maintenance efficacy concerns confidence in continuing a behaviour despite obstacles.
+mastery-approach-goal,mastery-goal,related but distinct,Mastery approach goals focus on developing competence or attaining understanding.
+mastery-as-a-recovery-experience,relaxation-as-a-recovery-experience,related but distinct,Mastery during recovery involves learning or challenge away from work. Relaxation emphasises reduced activation.
+mastery-avoidance-goal,mastery-goal,related but distinct,Mastery avoidance concerns avoiding loss of competence or failure to understand.
+mean-difference-in-evidence-synthesis,standardised-mean-difference-in-evidence-synthesis,related but distinct,Mean difference retains original units. Standardised mean difference expresses a contrast in standard deviation units.
+measurement-equivalence,partial-measurement-invariance,related but distinct,Partial invariance permits selected parameters to differ while retaining specified shared constraints.
+measurement-equivalence,strict-measurement-invariance,related but distinct,Strict invariance adds equality constraints on residual variances to earlier levels of invariance.
+mental-status-examination,orientation-in-mental-status-examination,related but distinct,"Orientation assesses awareness of time, place or person within the broader examination."
+missing-at-random,missing-completely-at-random,related but distinct,MCAR excludes dependence on both observed and missing values. MAR allows dependence on observed data.
+missing-at-random,missing-not-at-random,related but distinct,"Under MAR, observed information suffices to account for missingness. Under MNAR, missingness can still depend on unseen values."
+motivational-interviewing,planning-in-motivational-interviewing,related but distinct,"Planning develops concrete next steps when the person is ready, one process in motivational interviewing."
+motor-transfer,motor-transfer-test,related but distinct,Transfer is the effect of prior learning in another task or setting. A transfer test measures that effect.
+narcissistic-personality-disorder,personality-disorder,related but distinct,Narcissistic personality disorder specifies a DSM pattern involving grandiosity and need for admiration within the broader family.
+non-rem-sleep,rem-sleep,related but distinct,"REM and non-REM are different sleep states distinguished by patterns of brain activity, eye movements and muscle tone."
+normative-organisational-commitment,organisational-commitment,related but distinct,"Normative commitment reflects a felt obligation to stay, distinct from attachment or perceived cost."
+obsessive-compulsive-disorder,obsessive-compulsive-personality-disorder,related but distinct,"OCD involves obsessions or compulsions. OCPD concerns an enduring pattern of perfectionism, order and control. Either can occur without the other."
+opt-in-default,opt-out-default,related but distinct,"With opt-in, inaction leaves a person outside the programme. With opt-out, inaction keeps them enrolled."
+order-effect,question-order-effect,related but distinct,Question order is a specific sequence effect in which earlier questions influence later responses.
+paranoid-personality-disorder,personality-disorder,related but distinct,Paranoid personality disorder specifies pervasive distrust and suspiciousness within the DSM family.
+perceived-barriers-in-the-health-belief-model,perceived-benefits-in-the-health-belief-model,related but distinct,Benefits concern expected gains from action. Barriers concern obstacles or costs of taking that action.
+perceived-stress,perceived-stress-scale,related but distinct,Perceived stress is an appraisal. The scale samples reports of appraisal over a defined period.
+perception-in-situation-awareness,situation-awareness,related but distinct,Perception identifies relevant environmental cues before interpreting their meaning or anticipating change.
+performance-approach-goal,performance-goal,related but distinct,Performance approach goals target outperforming others or demonstrating competence.
+performance-avoidance-goal,performance-goal,related but distinct,Performance avoidance goals target avoiding an unfavourable judgement of ability.
+personality-disorder,schizoid-personality-disorder,related but distinct,Schizoid personality disorder is a specific DSM pattern of social detachment and restricted emotional expression.
+personality-disorder,schizotypal-personality-disorder,related but distinct,Schizotypal personality disorder describes a DSM pattern including interpersonal difficulties and unusual beliefs or perceptions. Classification varies by system.
+prediction-error,sensory-prediction-error,related but distinct,Sensory prediction error compares expected and actual sensory consequences. Other prediction errors can concern rewards.
+projection-in-situation-awareness,situation-awareness,related but distinct,Projection uses the current situation to anticipate future states.
+prospective-memory,prospective-memory-aid,related but distinct,Prospective memory supports remembering an intention later. A reminder supplies an external cue for that intention.
+psychological-contract,psychological-contract-breach,related but distinct,The psychological contract concerns perceived obligations. Breach is a perception that an obligation has gone unmet.
+random-sampling,stratified-random-sampling,related but distinct,Stratified sampling draws randomly within defined groups to control their representation.
+reflexive-thematic-analysis,thematic-analysis,related but distinct,Reflexive thematic analysis treats the researcher’s interpretive role as a resource within thematic analysis.
+refractory-period,relative-refractory-period,related but distinct,During relative recovery a stronger stimulus may trigger a spike. The refractory period also includes an absolute phase.
+response-rate,response-rate-in-surveys,different senses,Behavioural response rate counts events per unit time. Survey response rate uses eligible sampled cases as its denominator.
+self-disclosure,therapeutic-self-disclosure,related but distinct,Therapeutic disclosure is a practitioner’s purposeful disclosure constrained by client benefit and professional boundaries.
+self-monitoring,self-monitoring-trait,different senses,Behavioural self-monitoring records one’s actions. Trait self-monitoring concerns adapting self-presentation to social cues.
+separation-anxiety,separation-anxiety-disorder,related but distinct,Separation distress can be developmentally expected. Disorder requires excessive persistent symptoms with significant distress or impairment.
+situation-awareness,team-situation-awareness,related but distinct,"Team situation awareness concerns information needed across roles, including who needs to know what."
+social-capital,structural-social-capital,related but distinct,Structural social capital focuses on network organisation rather than only trust or shared meanings.
+social-comparison,upward-social-comparison,related but distinct,Upward comparison uses someone seen as doing better on a relevant dimension.
+standard-error,standard-error-of-measurement,different senses,A statistic’s standard error describes sampling variability. The standard error of measurement describes score uncertainty due to measurement error.
+strain-based-workfamily-conflict,time-based-workfamily-conflict,related but distinct,Time conflict reflects competing schedules. Strain conflict occurs when stress in one role disrupts another.
+unconditional-positive-regard,unconditional-positive-self-regard,related but distinct,Unconditional positive regard concerns acceptance of another person. Self-regard concerns acceptance of oneself.
+working-memory,working-memory-model,related but distinct,Working memory describes temporary maintenance and manipulation of information. The multicomponent model proposes how these functions are organised.

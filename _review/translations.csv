@@ -1,0 +1,565 @@
+id,english,proposed_chinese,status
+differential-reinforcement,Differential reinforcement,区别强化是对不同反应安排不同的强化条件，例如对某种替代行为给予更多强化。,Draft
+chaining,Chaining,行为链：将多个反应依次连接，使完成上一步为下一步创造条件，用于教授多步骤技能。,Draft
+prompt-fading,Prompt fading,提示渐隐：逐步撤除辅助，使学习者能独立作出反应。,Draft
+functional-behaviour-assessment,Functional behaviour assessment,功能性行为评估：系统评估与行为发生及维持相关的因素。,Draft
+token-economy,Token economy,代币制度：个体通过特定行为获得代币，再用代币兑换约定的强化物。,Draft
+differential-reinforcement-of-alternative-behaviour,Differential reinforcement of alternative behaviour,替代行为的区别强化是对适当的替代行为给予强化，同时减少对目标行为的强化。,Draft
+differential-reinforcement-of-incompatible-behaviour,Differential reinforcement of incompatible behaviour,不相容行为的区别强化是强化无法与目标行为同时发生的行为。,Draft
+case-formulation,Case formulation,个案概念化是对个人困难如何形成、持续或缓解提出的可修订假设，与作出诊断的目的不同。,Draft
+behavioural-activation,Behavioural activation,行为激活是一种针对抑郁的结构化干预方法，关注活动与情绪的联系，减少回避，并促进参与有意义或有奖赏性的活动。,Draft
+risk-assessment,Risk assessment,风险评估结合具体情境，评估潜在伤害、易感因素和保护因素，为照护提供依据。它无法确切预测个人结局。,Draft
+safety-planning,Safety planning,安全计划是共同识别危机预警信号、应对方法、求助对象及改善环境安全的措施。制定计划并不能保证安全。,Draft
+cognitive-restructuring,Cognitive restructuring,认知重构：识别并评估可能不利于适应的解释和信念。,Draft
+behavioural-experiment,Behavioural experiment,行为实验：通过有计划的活动检验某个预测或信念。,Draft
+relapse-prevention,Relapse prevention,复发预防：提前识别与问题再次出现有关的因素，并制订应对计划。,Draft
+psychoeducation,Psychoeducation,心理教育：系统介绍心理困难及其治疗的相关知识。,Draft
+transdiagnostic-treatment,Transdiagnostic treatment,跨诊断治疗：针对不同诊断类别所共有的心理过程进行干预。,Draft
+response-prevention,Response prevention,反应预防在暴露与反应预防治疗中指面对诱发因素时不实施强迫性仪式行为，包括旁人看不到的心理仪式。,Draft
+person-centred-therapy,Person-centred therapy,以人为中心疗法强调治疗关系中的共情、真诚一致及无条件积极关注。,Draft
+congruent-communication,Congruent communication,一致性沟通：沟通时的表达与自身真实体验和想传达的意思相符。,Draft
+paraphrasing,Paraphrasing,释义：咨询师用自己的话复述来访者的意思，核对理解是否准确。,Draft
+reflection-of-feeling,Reflection of feeling,情感反映：咨询师以试探性的方式表达自己对来访者所述情感的理解。,Draft
+therapeutic-silence,Therapeutic silence,治疗性沉默：咨询师有意停顿，为来访者留出思考和处理情绪的时间。,Draft
+scaling-questions,Scaling questions,量尺问句：邀请来访者用数字描述感受到的进展或希望达到的目标。,Draft
+miracle-question,Miracle question,奇迹问句：邀请来访者描述假如当前困难得到解决，生活会有何不同。,Draft
+percentile-rank,Percentile rank,百分等级以百分比表示某一分数在参照群体中的相对位置。相同分数的计入方式取决于所用规则。,Draft
+base-rate,Base rate,基率（基础率）指相关总体中具有某一特征的个体所占的比例。,Draft
+hyperpolarisation,Hyperpolarisation,超极化,Draft
+saltatory-conduction,Saltatory conduction,跳跃式传导,Draft
+excitatory-postsynaptic-potential,Excitatory postsynaptic potential,兴奋性突触后电位,Draft
+inhibitory-postsynaptic-potential,Inhibitory postsynaptic potential,抑制性突触后电位,Draft
+motor-cortex,Motor cortex,运动皮层,Draft
+somatosensory-cortex,Somatosensory cortex,躯体感觉皮层,Draft
+geneenvironment-interaction,Gene–environment interaction,基因与环境交互作用,Draft
+geneenvironment-correlation,Gene–environment correlation,基因与环境相关,Draft
+twin-design,Twin design,双生子研究设计,Draft
+suprachiasmatic-nucleus,Suprachiasmatic nucleus,视交叉上核,Draft
+sleep-homeostasis,Sleep homeostasis,睡眠稳态,Draft
+two-process-model-of-sleep,Two-process model of sleep,睡眠双过程模型,Draft
+non-rem-sleep,Non-REM sleep,非快速眼动睡眠,Draft
+sleep-spindle,Sleep spindle,睡眠纺锤波,Draft
+slow-wave-sleep,Slow-wave sleep,慢波睡眠,Draft
+savings-method,Savings method,节省法,Draft
+sensory-transduction,Sensory transduction,感觉转导,Draft
+sensory-adaptation,Sensory adaptation,感觉适应,Draft
+perceptual-constancy,Perceptual constancy,知觉恒常性,Draft
+binocular-disparity,Binocular disparity,双眼视差,Draft
+trichromatic-theory,Trichromatic theory,三色说,Draft
+opponent-process-theory-of-colour,Opponent-process theory of colour,色觉对立过程理论,Draft
+attentional-blink,Attentional blink,注意瞬脱,Draft
+cocktail-party-effect,Cocktail party effect,鸡尾酒会效应,Draft
+task-switching,Task switching,任务切换,Draft
+inhibitory-control,Inhibitory control,抑制控制,Draft
+cognitive-flexibility,Cognitive flexibility,认知灵活性,Draft
+updating,Updating,工作记忆更新,Draft
+linguistic-relativity,Linguistic relativity,语言相对论,Draft
+base-rate-neglect,Base-rate neglect,基率忽视,Draft
+conjunction-fallacy,Conjunction fallacy,合取谬误,Draft
+near-transfer,Near transfer,近迁移,Draft
+far-transfer,Far transfer,远迁移,Draft
+motor-adaptation,Motor adaptation,运动适应,Draft
+knowledge-of-results,Knowledge of results,结果反馈,Draft
+knowledge-of-performance,Knowledge of performance,动作表现反馈,Draft
+speedaccuracy-trade-off,Speed–accuracy trade-off,速度与准确性权衡,Draft
+conditioned-fear,Conditioned fear,条件性恐惧,Draft
+inhibitory-learning,Inhibitory learning,抑制性学习,Draft
+law-of-effect,Law of effect,效果律,Draft
+emotion-regulation-process-model,Emotion regulation process model,情绪调节过程模型,Draft
+amotivation,Amotivation,无动机,Draft
+identified-regulation,Identified regulation,认同调节,Draft
+introjected-regulation,Introjected regulation,内摄调节,Draft
+self-discrepancy-theory,Self-discrepancy theory,自我差异理论,Draft
+trait-stability,Trait stability,特质稳定性,Draft
+mean-level-personality-change,Mean-level personality change,人格平均水平变化,Draft
+secure-base,Secure base,安全基地,Draft
+chronosystem,Chronosystem,时间系统,Draft
+prenatal-development,Prenatal development,出生前发展,Draft
+life-course-perspective,Life course perspective,生命历程视角,Draft
+social-referencing,Social referencing,社会性参照,Draft
+overregularisation,Overregularisation,规则过度泛化,Draft
+uninvolved-parenting,Uninvolved parenting,忽视型教养,Draft
+formal-operational-stage,Formal operational stage,形式运算阶段,Draft
+pubertal-timing,Pubertal timing,青春期发育时机,Draft
+imaginary-audience,Imaginary audience,假想观众,Draft
+dual-systems-model-of-adolescent-risk,Dual systems model of adolescent risk,青少年冒险行为双系统模型,Draft
+peer-selection,Peer selection,同伴选择,Draft
+peer-socialisation,Peer socialisation,同伴社会化,Draft
+identity-achievement,Identity achievement,同一性获得,Draft
+identity-foreclosure,Identity foreclosure,同一性早闭,Draft
+identity-moratorium,Identity moratorium,同一性延缓,Draft
+identity-diffusion,Identity diffusion,同一性扩散,Draft
+socioemotional-selectivity-theory,Socioemotional selectivity theory,社会情绪选择理论,Draft
+selective-optimisation-with-compensation,Selective optimisation with compensation,选择性优化与补偿,Draft
+cognitive-reserve,Cognitive reserve,认知储备,Draft
+processing-speed-theory-of-ageing,Processing speed theory of ageing,老化的加工速度理论,Draft
+positivity-effect-in-ageing,Positivity effect in ageing,老化中的积极效应,Draft
+cohort-effect,Cohort effect,队列效应,Draft
+covariation-model,Covariation model,协变模型,Draft
+elaboration-likelihood-model,Elaboration likelihood model,精细加工可能性模型,Draft
+psychological-reactance,Psychological reactance,心理抗拒,Draft
+aggression,Aggression,攻击行为,Draft
+realistic-conflict-theory,Realistic conflict theory,现实冲突理论,Draft
+minimal-group-paradigm,Minimal group paradigm,最简群体范式,Draft
+superordinate-goal,Superordinate goal,超越群体界限的共同目标（上位目标）,Draft
+coordination-loss,Coordination loss,协调损失,Draft
+production-blocking,Production blocking,产生阻塞,Draft
+evaluation-apprehension,Evaluation apprehension,评价顾虑,Draft
+social-compensation,Social compensation,社会补偿,Draft
+kohler-effect,Köhler effect,科勒效应,Draft
+hidden-profile,Hidden profile,隐藏信息情境,Draft
+group-development-model,Group development model,群体发展模型,Draft
+transactive-memory-system,Transactive memory system,交互记忆系统,Draft
+referent-power,Referent power,参照权力,Draft
+expert-power,Expert power,专家权力,Draft
+response-shift,Response shift,反应转移,Draft
+psychological-sense-of-community,Psychological sense of community,心理社区感,Draft
+community-empowerment,Community empowerment,社区赋权,Draft
+participatory-action-research,Participatory action research,参与式行动研究,Draft
+primary-prevention,Primary prevention,一级预防,Draft
+need-to-belong,Need to belong,归属需要,Draft
+investment-model-of-commitment,Investment model of commitment,承诺投资模型,Draft
+self-disclosure,Self-disclosure,自我表露,Draft
+perceived-partner-responsiveness,Perceived partner responsiveness,感知伴侣回应性,Draft
+attachment-anxiety,Attachment anxiety,依恋焦虑,Draft
+attachment-avoidance,Attachment avoidance,依恋回避,Draft
+demandwithdraw-pattern,Demand–withdraw pattern,要求与退缩模式,Draft
+communal-relationship,Communal relationship,共有关系,Draft
+dsm-5-tr,DSM-5-TR,精神障碍诊断与统计手册第五版文本修订版,Draft
+icd-11,ICD-11,国际疾病分类第十一次修订本,Draft
+dimensional-classification,Dimensional classification,维度分类：沿严重程度或功能损害等连续维度描述差异，可与类别诊断并用。,Draft
+categorical-classification,Categorical classification,类别分类：依照明确要求将表现归入不同类别，即使其背后的差异可能是连续的。,Draft
+aetiology,Aetiology,病因学：研究导致某种状况的因素，常涉及多条相互作用的路径。,Draft
+functional-impairment,Functional impairment,功能损害：在具体情境中难以完成有意义的活动或履行角色职责，需要与症状数量分开考虑。,Draft
+hypomania,Hypomania,轻躁狂,Draft
+bipolar-i-disorder,Bipolar I disorder,双相Ⅰ型障碍,Draft
+bipolar-ii-disorder,Bipolar II disorder,双相Ⅱ型障碍,Draft
+obsessions,Obsessions,强迫思维,Draft
+compulsions,Compulsions,强迫行为,Draft
+depersonalisation,Depersonalisation,人格解体指感觉自己与身体、想法或行动相分离，仿佛从外部观察自己。,Draft
+derealisation,Derealisation,现实解体指周围环境显得不真实、遥远或如梦境一般，当事人仍可能意识到这是一种主观体验。,Draft
+somatic-symptom-disorder,Somatic symptom disorder,躯体症状障碍,Draft
+personality-disorder,Personality disorder,人格障碍,Draft
+borderline-personality-disorder,Borderline personality disorder,边缘型人格障碍,Draft
+delirium,Delirium,谵妄,Draft
+major-neurocognitive-disorder,Major neurocognitive disorder,重度神经认知障碍,Draft
+presenting-problem,Presenting problem,主诉：用当事人自己的话描述促使其寻求评估的当前困难、影响及相关情境。,Draft
+predisposing-factors,Predisposing factors,易感因素：在困难发生前可能增加个体易感性的因素。,Draft
+precipitating-factors,Precipitating factors,诱发因素：可能影响困难何时出现的事件或变化。,Draft
+perpetuating-factors,Perpetuating factors,维持因素：即使最初诱因已消失，仍可能使困难持续存在的过程。,Draft
+five-ps-formulation,Five Ps formulation,5P个案概念化：将当前问题、易感因素、诱发因素、维持因素和保护因素组织成可修订的解释。,Draft
+structured-clinical-interview,Structured clinical interview,结构化临床访谈：采用规定的问题和判断规则，以提高不同访谈者之间的一致性。,Draft
+collateral-information,Collateral information,旁证信息：来自照护者、学校等其他渠道的信息，使用时应考虑授权、隐私和情境。,Draft
+treatment-planning,Treatment planning,治疗计划制定：共同商定治疗目标、照护措施、职责分工、成效指标和复评时间。,Draft
+reliable-change-index,Reliable change index,可靠变化指数：以标准化差值评估分数变化相对于预期测量误差而言有多异常。,Draft
+clinically-significant-change,Clinically significant change,具有临床意义的变化：改善程度达到预先明确的、有实际意义的功能或临床状态变化标准。,Draft
+developmental-psychopathology,Developmental psychopathology,发展精神病理学,Draft
+equifinality,Equifinality,异途同归：不同发展路径可能导向相似结果，例如多种经历都可能导致回避上学。,Draft
+multifinality,Multifinality,同途异归：相似的早期经历在其他因素及环境变化的影响下，可能导向不同结局。,Draft
+developmental-cascade,Developmental cascade,发展级联：一个领域的变化影响另一个领域日后的发展机会或困难。,Draft
+internalising-difficulties,Internalising difficulties,内化问题：以担忧、情绪低落或退缩等内在痛苦为主的一类困难，有时不易被成人察觉。,Draft
+externalising-difficulties,Externalising difficulties,外化问题：以干扰性行为等外显表现为主的一类困难，不等同于任何单一诊断。,Draft
+separation-anxiety-disorder,Separation anxiety disorder,分离焦虑障碍,Draft
+selective-mutism,Selective mutism,选择性缄默症,Draft
+specific-learning-disorder,Specific learning disorder,特定学习障碍,Draft
+developmental-language-disorder,Developmental language disorder,发展性语言障碍,Draft
+developmental-coordination-disorder,Developmental coordination disorder,发育性协调障碍,Draft
+adaptive-functioning,Adaptive functioning,适应功能：个人在实际生活环境中应对概念性、社会性和实践性日常要求的能力。,Draft
+neurodiversity,Neurodiversity,神经多样性：人类大脑发育和运作方式存在差异，这一视角同时关注优势、功能障碍和环境壁垒。,Draft
+parent-mediated-intervention,Parent-mediated intervention,家长介导干预,Draft
+multi-informant-assessment,Multi-informant assessment,多信息提供者评估：综合儿童、照护者和教师等人的观察，并考虑报告差异是否反映情境或视角的不同。,Draft
+sensory-hyperreactivity,Sensory hyperreactivity,感觉反应过强：对感觉刺激反应特别强烈，例如因他人通常能忍受的声音而痛苦。,Draft
+masking,Masking,掩饰行为：为适应社会期待而隐藏或调整可观察到的差异，有时需要付出很大努力或导致疲惫。,Draft
+attending-behaviour,Attending behaviour,关注行为：通过言语和非言语行为表达关注，并考虑对方的沟通偏好和文化背景。,Draft
+therapeutic-boundaries,Therapeutic boundaries,治疗边界：双方就角色、时间、联系和责任约定界限，以保护咨询关系。,Draft
+multicultural-counselling,Multicultural counselling,多元文化咨询：探讨身份、文化、权力与情境，调整沟通方式并反思咨询师自身的假设。,Draft
+group-counselling,Group counselling,团体咨询：在带领者的协助下，成员探讨共同关切，并通过反馈与互动学习。,Draft
+career-counselling,Career counselling,生涯咨询：共同探索职业兴趣、价值观、能力、机会和限制，为职业决定提供依据。,Draft
+therapeutic-self-disclosure,Therapeutic self-disclosure,治疗性自我表露：专业人员有目的地分享个人经历，需考虑对来访者的潜在益处及对专业边界的影响。,Draft
+psychodynamic-psychotherapy,Psychodynamic psychotherapy,心理动力学治疗：探索反复出现的情绪和关系模式，包括未被意识到的过程及治疗关系中浮现的模式。,Draft
+interpersonal-psychotherapy,Interpersonal psychotherapy,人际心理治疗：将症状与当前人际关系及角色转变、争执或哀伤等问题联系起来的结构化治疗。,Draft
+family-systems-therapy,Family systems therapy,家庭系统治疗：关注家庭及更广泛系统中的相互影响，避免将责任归咎于单个家庭成员。,Draft
+gestalt-therapy,Gestalt therapy,格式塔治疗：强调当下觉察、接触以及探索经验如何组织起来的体验式治疗。,Draft
+existential-therapy,Existential therapy,存在主义治疗：探索意义、自由、责任以及人如何面对不可避免的生命局限。,Draft
+schema-therapy,Schema therapy,图式治疗：综合多种方法，探索与未满足的需要相关的持久认知、情绪及应对模式。,Draft
+play-therapy,Play therapy,游戏治疗：根据发展阶段，在治疗关系中通过游戏促进表达、沟通或技能练习。,Draft
+mindfulness-based-cognitive-therapy,Mindfulness-based cognitive therapy,正念认知疗法：将正念练习与认知方法结合，相关研究尤其关注抑郁复发的预防。,Draft
+trauma-focused-cognitive-behavioural-therapy,Trauma-focused cognitive behavioural therapy,创伤聚焦认知行为疗法：面向受创伤影响的儿童和青少年的结构化治疗，可根据发展阶段处理创伤体验，并邀请能提供支持的照护者参与。,Draft
+behaviour-therapy,Behaviour therapy,行为治疗：运用学习原理和功能评估来促进行为改变的一类方法。,Draft
+psychological-flexibility,Psychological flexibility,心理灵活性,Draft
+experiential-avoidance,Experiential avoidance,经验性回避,Draft
+transference,Transference,移情：以往关系中的期待或情感在当前关系中显现，也可发生在与治疗师的关系中。,Draft
+countertransference,Countertransference,反移情：治疗师对来访者的情绪反应及其对治疗工作的潜在影响，常在督导中探讨。,Draft
+abc-recording,ABC recording,前因—行为—后果记录：记录行为发生前的情境、可观察行为和随后的事件。反复出现的顺序有助于提出假设，但无法证明行为功能。,Draft
+baseline-measurement,Baseline measurement,基线测量：在干预前反复观察，以估计起始水平、变化趋势和变异程度。,Draft
+continuous-recording,Continuous recording,连续记录：在观察期间尽可能记录目标行为的每次发生或相关时间特征。,Draft
+event-recording,Event recording,事件记录：在观察期间对界定明确的行为逐次计数。,Draft
+response-rate,Response rate,反应率：单位观察时间内反应发生的次数，便于比较时长不同的观察期。,Draft
+duration-recording,Duration recording,持续时间记录：记录每次反应持续的时间或整个观察期内的累计时长。,Draft
+latency-recording,Latency recording,潜伏期记录：记录从指定事件发生到反应开始的时间。,Draft
+interresponse-time,Interresponse time,反应间隔时间：连续两次指定反应之间的时间，常从前一次结束计至下一次开始。,Draft
+permanent-product-recording,Permanent product recording,永久性行为产物记录：通过已完成的习题等可保留且能可靠反映目标行为的结果来测量行为。,Draft
+discontinuous-recording,Discontinuous recording,非连续记录：在选定时段或时点抽样记录反应是否发生，可能产生估计偏差。,Draft
+partial-interval-recording,Partial-interval recording,部分时距记录：时段内只要有一次目标行为就记为发生，可能高估行为占用的时间比例。,Draft
+whole-interval-recording,Whole-interval recording,全时距记录：只有行为持续整个观察时段才记为发生，可能低估行为占用的时间比例。,Draft
+momentary-time-sampling,Momentary time sampling,瞬时时间取样：在特定时点（如每分钟结束时）记录某行为是否正在发生。,Draft
+interobserver-agreement,Interobserver agreement,观察者间一致性,Draft
+functional-analysis-of-behaviour,Functional analysis of behaviour,行为功能分析：通过系统改变环境条件，实验性评估特定行为是否随之改变。,Draft
+task-analysis,Task analysis,任务分析：将复杂技能分解成可以观察的步骤，以便教学与评估。,Draft
+prompting,Prompting,提示：在学习技能时提供额外线索或协助，提高成功作出反应的可能性。,Draft
+differential-reinforcement-of-other-behaviour,Differential reinforcement of other behaviour,其他行为的区别强化：在指定时段内或特定观察时刻未出现目标行为时给予强化。,Draft
+differential-reinforcement-of-low-rates,Differential reinforcement of low rates,低频行为的区别强化：在某行为仍有用但需要降低频率时，对较低的反应率或较长的反应间隔给予强化。,Draft
+motivating-operation,Motivating operation,动机操作：暂时改变某种后果的效力以及过去产生该后果的行为发生概率的事件。,Draft
+automatic-reinforcement,Automatic reinforcement,自动强化：行为本身产生维持该行为的后果，无需他人提供强化物。,Draft
+response-maintenance,Response maintenance,反应维持：在正式教学结束或额外支持逐渐撤除后，习得的技能仍能保持。,Draft
+treatment-integrity,Treatment integrity,治疗实施完整性：衡量实际操作与既定方案相符的程度，应与治疗效果分开评估。,Draft
+assent-withdrawal,Assent withdrawal,撤回参与意愿指通过言语或非言语方式表达不愿继续参与，应认真对待当事人的表达和选择。,Draft
+apraxia,Apraxia,失用症：难以完成习得的有目的动作，且不能仅用肌无力或未理解指令来解释。,Draft
+agnosia,Agnosia,失认症：基本感觉足以察觉刺激，却难以通过某一感觉通道辨认该刺激。,Draft
+prosopagnosia,Prosopagnosia,面孔失认症：辨认熟悉面孔有明显困难，可在发育过程中出现，也可后天获得。,Draft
+hemispatial-neglect,Hemispatial neglect,半侧空间忽略,Draft
+anterograde-amnesia,Anterograde amnesia,顺行性遗忘：记忆障碍发生后，难以形成持久的新记忆。,Draft
+double-dissociation,Double dissociation,双重分离：一种情况对任务甲的影响较大，另一种情况对任务乙的影响较大，提示两种功能可能部分分离。,Draft
+executive-dysfunction,Executive dysfunction,执行功能障碍：在组织目标导向活动时遇到困难，例如难以规划、监控或调整反应。,Draft
+trauma-exposure,Trauma exposure,创伤暴露,Draft
+intrusive-recollection,Intrusive recollection,侵入性回忆,Draft
+hypervigilance,Hypervigilance,过度警觉,Draft
+trauma-related-avoidance,Trauma-related avoidance,创伤相关回避,Draft
+complex-ptsd,Complex PTSD,复杂性创伤后应激障碍,Draft
+post-traumatic-growth,Post-traumatic growth,创伤后成长,Draft
+trauma-informed-care,Trauma-informed care,创伤知情照护：在服务中重视安全、信任和选择权，并考虑创伤可能产生的影响。,Draft
+substance-use-disorder,Substance use disorder,物质使用障碍：物质使用导致具有临床意义的功能损害，可表现为控制困难或虽有不良后果仍继续使用。,Draft
+tolerance,Tolerance,耐受性指反复使用相同剂量的物质后效果明显减弱，或需更大剂量才能产生相近效果。仅有耐受性不能判定存在物质使用障碍。,Draft
+withdrawal,Withdrawal,戒断：对某种物质产生生理适应后，减少或停止使用时可能出现的一组症状。,Draft
+craving,Craving,渴求：对某种行为或物质产生强烈的主观欲望，有时由相关线索引发。,Draft
+cue-reactivity,Cue reactivity,线索反应性：遇到曾与奖赏性活动相关的信号时，渴望、注意或生理反应发生变化。,Draft
+incentive-sensitisation-theory,Incentive sensitisation theory,诱因敏化理论：该理论认为反复接触可能增强线索引发的渴望，而愉悦感未必随之增强。,Draft
+gambling-disorder,Gambling disorder,赌博障碍,Draft
+harm-reduction,Harm reduction,减害：在尊重个人目标和处境的基础上，减少某项活动的不良后果。,Draft
+biopsychosocial-model-of-disability,Biopsychosocial model of disability,残障的生物心理社会模型,Draft
+activity-limitation,Activity limitation,活动受限,Draft
+participation-restriction,Participation restriction,参与局限,Draft
+cognitive-rehabilitation,Cognitive rehabilitation,认知康复：通过个别化训练改善认知功能，或发展支持日常活动的替代方法。,Draft
+compensatory-strategy,Compensatory strategy,代偿策略：在持续存在功能限制时，通过替代方法或外部辅助工具实现目标。,Draft
+goal-attainment-scaling,Goal attainment scaling,目标达成量表：根据预先为个人目标设定的不同达成水平来衡量进展。,Draft
+cognitive-load-theory,Cognitive load theory,认知负荷理论,Draft
+split-attention-effect,Split-attention effect,注意分散效应,Draft
+multimedia-principle,Multimedia principle,多媒体原则,Draft
+learning-styles-matching-hypothesis,Learning styles matching hypothesis,学习风格匹配假说,Draft
+automation-bias,Automation bias,自动化偏差,Draft
+individualised-education-plan,Individualised education plan,个别化教育计划,Draft
+educational-accommodation,Educational accommodation,教育便利措施,Draft
+curriculum-modification,Curriculum modification,课程调整,Draft
+job-analysis,Job analysis,工作分析,Draft
+structured-employment-interview,Structured employment interview,结构化招聘面试,Draft
+work-sample-test,Work sample test,工作样本测验,Draft
+assessment-centre,Assessment centre,评价中心,Draft
+criterion-deficiency,Criterion deficiency,效标缺失,Draft
+organisational-culture,Organisational culture,组织文化,Draft
+organisational-climate,Organisational climate,组织氛围,Draft
+training-transfer,Training transfer,培训迁移,Draft
+job-demandcontrol-model,Job demand–control model,工作要求与控制模型,Draft
+emotional-labour,Emotional labour,情绪劳动,Draft
+surface-acting,Surface acting,表层扮演,Draft
+deep-acting,Deep acting,深层扮演,Draft
+workfamily-conflict,Work–family conflict,工作家庭冲突,Draft
+psychological-detachment-from-work,Psychological detachment from work,工作心理脱离,Draft
+perceived-susceptibility,Perceived susceptibility,感知易感性,Draft
+perceived-severity,Perceived severity,感知严重性,Draft
+cues-to-action,Cues to action,行动线索,Draft
+intentionbehaviour-gap,Intention–behaviour gap,意向与行为差距,Draft
+subjective-wellbeing,Subjective wellbeing,主观幸福感,Draft
+hedonic-wellbeing,Hedonic wellbeing,享乐型幸福感,Draft
+eudaimonic-wellbeing,Eudaimonic wellbeing,实现型幸福感,Draft
+broaden-and-build-theory,Broaden-and-build theory,拓展与建构理论,Draft
+competitive-state-anxiety,Competitive state anxiety,竞赛状态焦虑,Draft
+choking-under-pressure,Choking under pressure,压力下表现失常,Draft
+external-focus-of-attention,External focus of attention,外部注意焦点,Draft
+internal-focus-of-attention,Internal focus of attention,内部注意焦点,Draft
+motivational-climate,Motivational climate,动机氛围,Draft
+eyewitness-identification,Eyewitness identification,目击者辨认,Draft
+procedural-justice,Procedural justice,程序公正,Draft
+place-attachment,Place attachment,地方依恋,Draft
+crowding,Crowding,拥挤感,Draft
+attention-restoration-theory,Attention restoration theory,注意恢复理论,Draft
+environmental-stressor,Environmental stressor,环境应激源,Draft
+pro-environmental-behaviour,Pro-environmental behaviour,亲环境行为,Draft
+behavioural-spillover,Behavioural spillover,行为溢出效应,Draft
+decoy-effect,Decoy effect,诱饵效应,Draft
+endowment-effect,Endowment effect,禀赋效应,Draft
+mental-accounting,Mental accounting,心理账户,Draft
+choice-overload,Choice overload,选择过载,Draft
+default-effect,Default effect,默认效应,Draft
+brand-loyalty,Brand loyalty,品牌忠诚,Draft
+online-disinhibition-effect,Online disinhibition effect,网络去抑制效应,Draft
+context-collapse,Context collapse,情境坍缩,Draft
+fear-of-missing-out,Fear of missing out,错失恐惧,Draft
+parasocial-relationship,Parasocial relationship,拟社会关系,Draft
+cyberbullying,Cyberbullying,网络欺凌,Draft
+algorithmic-curation,Algorithmic curation,算法筛选与编排,Draft
+natural-selection,Natural selection,自然选择,Draft
+inclusive-fitness,Inclusive fitness,广义适合度,Draft
+kin-selection,Kin selection,亲缘选择,Draft
+situation-awareness,Situation awareness,情境意识,Draft
+mental-workload,Mental workload,心理工作负荷,Draft
+affordance,Affordance,可供性,Draft
+fittss-law,Fitts’s law,菲茨定律,Draft
+affective-polarisation,Affective polarisation,情感极化,Draft
+motivated-reasoning,Motivated reasoning,动机性推理,Draft
+system-justification-theory,System justification theory,系统合理化理论,Draft
+social-dominance-orientation,Social dominance orientation,社会支配倾向,Draft
+right-wing-authoritarianism,Right-wing authoritarianism,右翼威权主义,Draft
+collective-action,Collective action,集体行动,Draft
+minority-stress-model,Minority stress model,少数群体压力模型,Draft
+intersectionality,Intersectionality,交叉性,Draft
+extraneous-variable,Extraneous variable,额外变量,Draft
+blinding,Blinding,盲法,Draft
+absolute-threshold,Absolute threshold,绝对阈限,Draft
+difference-threshold,Difference threshold,差别阈限,Draft
+webers-law,Weber’s law,韦伯定律,Draft
+signal-detection-theory,Signal detection theory,信号检测论,Draft
+discriminability,Discriminability,辨别力,Draft
+decision-criterion,Decision criterion,决策标准,Draft
+go-no-go-task,Go/no-go task,执行与抑制任务,Draft
+stop-signal-task,Stop-signal task,停止信号任务,Draft
+n-back-task,N-back task,N-back任务,Draft
+sampling-frame,Sampling frame,抽样框,Draft
+stratified-random-sampling,Stratified random sampling,分层随机抽样,Draft
+cluster-sampling,Cluster sampling,整群抽样,Draft
+snowball-sampling,Snowball sampling,滚雪球抽样,Draft
+response-rate-in-surveys,Response rate in surveys,调查应答率,Draft
+randomised-controlled-trial,Randomised controlled trial,随机对照试验,Draft
+intention-to-treat-analysis,Intention-to-treat analysis,意向性治疗分析,Draft
+single-case-experimental-design,Single-case experimental design,单一被试实验设计,Draft
+reversal-design,Reversal design,反转设计,Draft
+multiple-baseline-design,Multiple baseline design,多基线设计,Draft
+alternating-treatments-design,Alternating treatments design,交替处理设计,Draft
+changing-criterion-design,Changing criterion design,改变标准设计,Draft
+visual-analysis-of-single-case-data,Visual analysis of single-case data,单一被试数据的视觉分析,Draft
+semi-structured-interview,Semi-structured interview,半结构化访谈,Draft
+focus-group,Focus group,焦点小组,Draft
+reflexive-thematic-analysis,Reflexive thematic analysis,反思性主题分析,Draft
+qualitative-coding,Qualitative coding,质性编码,Draft
+reflexivity,Reflexivity,反身性,Draft
+grounded-theory,Grounded theory,扎根理论,Draft
+member-checking,Member checking,参与者核查,Draft
+data-saturation,Data saturation,数据饱和,Draft
+audit-trail,Audit trail,审计轨迹,Draft
+mixed-methods-research,Mixed methods research,混合方法研究,Draft
+convergent-design,Convergent design,汇聚式设计,Draft
+explanatory-sequential-design,Explanatory sequential design,解释型序列设计,Draft
+exploratory-sequential-design,Exploratory sequential design,探索型序列设计,Draft
+joint-display,Joint display,联合展示,Draft
+panel-attrition,Panel attrition,追踪调查样本流失,Draft
+interquartile-range,Interquartile range,四分位距,Draft
+skewness,Skewness,偏度,Draft
+z-score,Z score,Z分数,Draft
+central-limit-theorem,Central limit theorem,中心极限定理,Draft
+conditional-probability,Conditional probability,条件概率,Draft
+null-hypothesis,Null hypothesis,零假设,Draft
+significance-level,Significance level,显著性水平,Draft
+statistical-significance,Statistical significance,统计显著性,Draft
+degrees-of-freedom,Degrees of freedom,自由度,Draft
+one-sample-t-test,One-sample t-test,单样本t检验,Draft
+independent-samples-t-test,Independent samples t-test,独立样本t检验,Draft
+paired-samples-t-test,Paired samples t-test,配对样本t检验,Draft
+repeated-measures-anova,Repeated measures ANOVA,重复测量方差分析,Draft
+main-effect,Main effect,主效应,Draft
+pearson-correlation,Pearson correlation,皮尔逊相关,Draft
+chi-square-test-of-independence,Chi-square test of independence,卡方独立性检验,Draft
+mannwhitney-u-test,Mann–Whitney U test,曼–惠特尼U检验,Draft
+cohens-d,Cohen’s d,科恩d值,Draft
+odds-ratio,Odds ratio,比值比,Draft
+multiple-linear-regression,Multiple linear regression,多元线性回归,Draft
+residual,Residual,残差,Draft
+coefficient-of-determination,Coefficient of determination,决定系数,Draft
+homoscedasticity,Homoscedasticity,方差齐性,Draft
+multicollinearity,Multicollinearity,多重共线性,Draft
+multilevel-modelling,Multilevel modelling,多层次建模,Draft
+bayesian-inference,Bayesian inference,贝叶斯推断,Draft
+bayes-factor,Bayes factor,贝叶斯因子,Draft
+missing-at-random,Missing at random,随机缺失,Draft
+multiple-imputation,Multiple imputation,多重插补,Draft
+random-effects-meta-analysis,Random-effects meta-analysis,随机效应元分析,Draft
+heterogeneity-in-meta-analysis,Heterogeneity in meta-analysis,元分析中的异质性,Draft
+latent-variable,Latent variable,潜变量,Draft
+item-difficulty,Item difficulty,项目难度,Draft
+item-discrimination,Item discrimination,项目区分度,Draft
+rasch-model,Rasch model,拉施模型,Draft
+test-information-function,Test information function,测验信息函数,Draft
+exploratory-factor-analysis,Exploratory factor analysis,探索性因素分析,Draft
+confirmatory-factor-analysis,Confirmatory factor analysis,验证性因素分析,Draft
+factor-loading,Factor loading,因素载荷,Draft
+intraclass-correlation-coefficient,Intraclass correlation coefficient,组内相关系数,Draft
+registered-report,Registered report,注册报告,Draft
+p-hacking,P-hacking,操纵分析以追求显著性,Draft
+selective-outcome-reporting,Selective outcome reporting,选择性结局报告,Draft
+direct-replication,Direct replication,直接重复研究,Draft
+evidence-based-practice-in-psychology,Evidence-based practice in psychology,心理学循证实践,Draft
+efficacy,Efficacy,理想条件下的效力,Draft
+effectiveness,Effectiveness,真实情境下的效果,Draft
+clinical-expertise,Clinical expertise,临床专长,Draft
+risk-of-bias,Risk of bias,偏倚风险,Draft
+grade-framework,GRADE framework,GRADE证据分级框架,Draft
+number-needed-to-treat,Number needed to treat,需治疗人数,Draft
+treatment-acceptability,Treatment acceptability,治疗可接受性,Draft
+implementation-science,Implementation science,实施科学,Draft
+alternative-hypothesis,Alternative hypothesis,备择假设,Draft
+activities-of-daily-living,Activities of daily living,日常生活活动,Draft
+instrumental-activities-of-daily-living,Instrumental activities of daily living,工具性日常生活活动,Draft
+personenvironment-fit-in-ageing,Person–environment fit in ageing,老年期个体与环境匹配,Draft
+ego-integrity,Ego integrity,自我整合,Draft
+subjective-age,Subjective age,主观年龄,Draft
+pubertal-tempo,Pubertal tempo,青春期发育速度,Draft
+adolescent-autonomy-development,Adolescent autonomy development,青少年自主性发展,Draft
+parental-monitoring,Parental monitoring,父母监控,Draft
+adolescent-disclosure,Adolescent disclosure,青少年自我表露,Draft
+peer-crowd,Peer crowd,同伴声誉群体,Draft
+clique,Clique,同伴小团体,Draft
+peer-status,Peer status,同伴地位,Draft
+sociometric-nomination,Sociometric nomination,社会测量提名,Draft
+social-capital,Social capital,社会资本,Draft
+bonding-social-capital,Bonding social capital,凝聚型社会资本,Draft
+bridging-social-capital,Bridging social capital,桥接型社会资本,Draft
+universal-prevention,Universal prevention,普遍性预防,Draft
+selective-prevention,Selective prevention,选择性预防,Draft
+indicated-prevention,Indicated prevention,指征性预防,Draft
+community-needs-assessment,Community needs assessment,社区需求评估,Draft
+interdependence-theory,Interdependence theory,相互依赖理论,Draft
+comparison-level,Comparison level,比较水平,Draft
+comparison-level-for-alternatives,Comparison level for alternatives,替代选择比较水平,Draft
+equity-in-relationships,Equity in relationships,关系公平性,Draft
+capitalisation-in-relationships,Capitalisation in relationships,亲密关系中的积极事件分享,Draft
+active-constructive-responding,Active constructive responding,积极建设性回应,Draft
+dyadic-coping,Dyadic coping,二元应对,Draft
+similarityattraction-effect,Similarity–attraction effect,相似性吸引效应,Draft
+propinquity-effect,Propinquity effect,邻近效应,Draft
+premorbid-functioning,Premorbid functioning,病前功能：根据记录、个人经历和相对保留的技能，谨慎推估患病或受伤前的能力。,Draft
+performance-validity,Performance validity,表现效度：观察到的任务表现能否支持对所评估能力作出可信解释。,Draft
+symptom-validity,Symptom validity,症状效度：评估症状报告的准确性及可解释程度，需与认知任务表现的效度分开判断。,Draft
+mild-cognitive-impairment,Mild cognitive impairment,轻度认知障碍：认知能力出现超出预期的下降，但日常生活仍相对独立，后续变化因人而异。,Draft
+anosognosia,Anosognosia,病感失认：神经系统发生变化后，对某项功能损害的觉察减弱，不同能力领域的觉察程度可能不同。,Draft
+confabulation,Confabulation,虚构症指在没有刻意欺骗意图的情况下产生不准确或虚构的回忆，常见于记忆受损的情境。,Draft
+perseveration,Perseveration,持续言动（持续性重复反应）：即使任务要求或反馈提示应当改变，仍持续使用原来的反应或策略。,Draft
+visual-field-loss,Visual field loss,视野缺损：部分视野内的视觉敏感性下降，可能影响空间注意的评估。,Draft
+constructional-impairment,Constructional impairment,构成障碍：难以将各个部分组织为完整的图形或构造，可能有多种原因。,Draft
+ideomotor-apraxia,Ideomotor apraxia,观念运动性失用症：尽管基本运动能力和理解能力足够，仍难以按指令完成习得的手势。,Draft
+anomia,Anomia,命名障碍,Draft
+alexia,Alexia,失读症：神经系统受损后出现的阅读障碍，有别于发展性阅读困难。,Draft
+agraphia,Agraphia,失写症：后天出现的书写困难，可能涉及语言或运动功能。,Draft
+acute-stress-disorder,Acute stress disorder,急性应激障碍：DSM中描述的一种诊断，涉及创伤暴露后首月内出现的、有一定时限并伴有功能损害的创伤相关症状。,Draft
+peritraumatic-dissociation,Peritraumatic dissociation,围创伤期解离：在创伤事件发生时或紧邻事件的时期出现疏离感或意识状态变化。,Draft
+trauma-related-guilt,Trauma-related guilt,创伤相关内疚：因认为自己对创伤事件中的行为、疏忽或结果负有责任而感到痛苦。,Draft
+moral-injury,Moral injury,道德创伤：因感到深信的道德原则受到违背而持续痛苦，并非DSM中的独立诊断。,Draft
+safety-behaviour,Safety behaviour,安全行为：为避免担心的结果而采取的行动，有时会妨碍个体了解威胁是否真的会发生。,Draft
+fear-generalisation,Fear generalisation,恐惧泛化：习得的威胁反应扩展至类似危险线索的刺激，其中可能包括安全刺激。,Draft
+extinction-recall,Extinction recall,消退记忆提取：再次遇到曾预示威胁的线索时，提取先前消退学习形成的记忆。,Draft
+secondary-traumatic-stress,Secondary traumatic stress,继发性创伤应激：间接接触他人的创伤经历后出现类似创伤反应的痛苦，常见于助人情境。,Draft
+vicarious-traumatisation,Vicarious traumatisation,替代性创伤：一种观点认为，持续接触他人的创伤经历可能逐渐改变助人者对安全、信任或意义的信念。,Draft
+prolonged-grief-disorder,Prolonged grief disorder,持续性哀伤障碍,Draft
+incentive-salience,Incentive salience,诱因显著性：线索获得吸引注意并激发个体追求奖赏的动机作用。,Draft
+hedonic-impact,Hedonic impact,享乐体验：奖赏带来的愉悦感，其变化可能与获取奖赏的动机不同步。,Draft
+outcome-devaluation,Outcome devaluation,结果贬值：在实验中降低某种结果的价值，以检验习得行为是否仍对结果价值敏感。,Draft
+habitual-action,Habitual action,习惯性行为：主要受习得的情境线索控制，对结果当前价值的变化相对不敏感的行为。,Draft
+goal-directed-action,Goal-directed action,目标导向行为：根据对行动后果的认识以及这些后果对自己当前的价值来采取行动。,Draft
+abstinence-violation-effect,Abstinence violation effect,破戒效应：一种理论认为，把一次失误解读为个人失败可能增加问题持续的风险。,Draft
+recovery-capital,Recovery capital,康复资本：支持个人实现自主选择的康复目标的个人、社会和社区资源。,Draft
+contingency-management,Contingency management,权变管理：在双方商定的治疗方案中，将明确的行为后果与可客观判断的目标达成情况联系起来。,Draft
+gaming-disorder,Gaming disorder,游戏障碍,Draft
+behavioural-economics-of-demand,Behavioural economics of demand,需求的行为经济学：研究人们对物品或活动的需求量如何随成本及可用替代选项而变化。,Draft
+return-to-work-self-efficacy,Return-to-work self-efficacy,复工自我效能感：对自己能否应对因健康原因离岗后重返工作岗位所面临的具体要求的信心。,Draft
+vocational-rehabilitation,Vocational rehabilitation,职业康复：在健康状况或残障造成障碍时，支持个人获得、恢复或保留有意义的工作。,Draft
+supported-employment,Supported employment,支持性就业：为个人在普通工作环境中寻找和保留竞争性就业岗位提供个别化协助。,Draft
+environmental-facilitator,Environmental facilitator,环境促进因素：使个人更容易参与活动的物理、社会或制度环境特征。,Draft
+environmental-barrier,Environmental barrier,环境障碍因素：在具体环境中限制有特定需要的人获得资源或参与活动的因素。,Draft
+self-management-support,Self-management support,自我管理支持：通过合作帮助当事人提升应对长期健康问题日常影响的技能与信心。,Draft
+adjustment-to-disability,Adjustment to disability,残障适应：随个人处境和环境障碍变化，持续调整活动、目标及自我认同。,Draft
+response-generalisation,Response generalisation,反应泛化：学习后出现未经直接训练但功能相近的新反应，有别于在新情境中作出原有反应。,Draft
+errorless-learning,Errorless learning,无错学习：在学习过程中尽量减少错误反应的教学方法，也用于记忆康复研究。,Draft
+spaced-retrieval,Spaced retrieval,间隔提取：逐渐延长回忆练习的间隔，帮助保持特定信息或动作。,Draft
+prospective-memory-aid,Prospective memory aid,前瞻记忆辅助工具：用外部线索提示日后应做的事情，例如用日历提醒执行计划。,Draft
+decision-latitude,Decision latitude,决策自主度,Draft
+workplace-autonomy,Workplace autonomy,工作自主性,Draft
+work-recovery,Work recovery,工作后恢复,Draft
+work-rumination,Work rumination,工作反刍,Draft
+life-satisfaction,Life satisfaction,生活满意度,Draft
+illusory-post-traumatic-growth,Illusory post-traumatic growth,错觉性创伤后成长,Draft
+contextual-interference-effect,Contextual interference effect,情境干扰效应,Draft
+blocked-practice,Blocked practice,组块练习,Draft
+random-practice,Random practice,随机练习,Draft
+athletic-identity,Athletic identity,运动员身份认同,Draft
+athlete-burnout,Athlete burnout,运动员倦怠,Draft
+rating-of-perceived-exertion,Rating of perceived exertion,主观用力程度评分,Draft
+reinvestment-theory,Reinvestment theory,再投入理论,Draft
+unconscious-transference,Unconscious transference,无意识移情（目击辨认）,Draft
+place-identity,Place identity,地方认同,Draft
+perceived-restorativeness,Perceived restorativeness,感知恢复性,Draft
+soft-fascination,Soft fascination,柔性吸引,Draft
+territoriality,Territoriality,领域性,Draft
+personal-space,Personal space,个人空间,Draft
+valuebeliefnorm-theory,Value–belief–norm theory,价值信念规范理论,Draft
+reference-price,Reference price,参照价格,Draft
+transaction-utility,Transaction utility,交易效用,Draft
+payment-salience,Payment salience,支付显著性,Draft
+compromise-effect,Compromise effect,折中效应,Draft
+variety-seeking,Variety seeking,多样化寻求,Draft
+consideration-set,Consideration set,考虑集,Draft
+post-purchase-dissonance,Post-purchase dissonance,购后失调,Draft
+consumer-involvement,Consumer involvement,消费者涉入,Draft
+notification-interruption,Notification interruption,通知干扰,Draft
+digital-divide,Digital divide,数字鸿沟,Draft
+online-self-presentation,Online self-presentation,网络自我呈现,Draft
+hyperpersonal-model,Hyperpersonal model,超人际传播模型,Draft
+parasocial-interaction,Parasocial interaction,拟社会互动,Draft
+hamiltons-rule,Hamilton’s rule,汉密尔顿法则,Draft
+slip-in-action,Slip in action,动作失误,Draft
+mistake-in-planning,Mistake in planning,计划错误,Draft
+human-centred-design,Human-centred design,以人为中心的设计,Draft
+usability,Usability,可用性,Draft
+think-aloud-protocol,Think-aloud protocol,出声思维法,Draft
+gulf-of-evaluation,Gulf of evaluation,评估鸿沟,Draft
+trust-calibration,Trust calibration,信任校准,Draft
+political-efficacy,Political efficacy,政治效能感,Draft
+relative-deprivation,Relative deprivation,相对剥夺感,Draft
+group-based-anger,Group-based anger,群体愤怒,Draft
+sexism,Sexism,性别歧视,Draft
+dynamic-assessment,Dynamic assessment,动态评估,Draft
+transition-planning,Transition planning,转衔计划,Draft
+embedded-mixed-methods-design,Embedded mixed methods design,嵌入式混合方法设计,Draft
+connecting-in-mixed-methods,Connecting in mixed methods,混合方法中的衔接,Draft
+building-in-mixed-methods,Building in mixed methods,混合方法中的构建,Draft
+merging-in-mixed-methods,Merging in mixed methods,混合方法中的合并,Draft
+consensus-criterion,Consensus criterion,共识标准,Draft
+absolute-risk-reduction,Absolute risk reduction,绝对风险降低,Draft
+relative-risk,Relative risk,相对风险,Draft
+feasibility-of-implementation,Feasibility of implementation,实施可行性,Draft
+intervention-adoption,Intervention adoption,干预采纳,Draft
+sustainability-of-implementation,Sustainability of implementation,实施可持续性,Draft
+pavlovs-conditioning-research,Pavlov’s conditioning research,巴甫洛夫条件反射研究,Draft
+skinners-pigeon-study,Skinner’s pigeon study,斯金纳鸽子实验,Draft
+bobo-doll-experiment,Bobo doll experiment,波波玩偶实验,Draft
+asch-line-judgement-experiments,Asch line judgement experiments,阿施线段判断实验,Draft
+milgram-obedience-study,Milgram obedience study,米尔格拉姆服从实验,Draft
+sherifs-autokinetic-study,Sherif’s autokinetic study,谢里夫自主运动错觉实验,Draft
+robbers-cave-field-study,Robbers Cave field study,罗伯斯山洞野外实验,Draft
+bystander-intervention-experiment,Bystander intervention experiment,旁观者干预实验,Draft
+forced-compliance-experiment,Forced compliance experiment,诱导服从实验,Draft
+loftus-and-palmer-car-crash-experiments,Loftus and Palmer car crash experiments,洛夫特斯与帕尔默车祸实验,Draft
+strange-situation-procedure,Strange Situation procedure,陌生情境程序,Draft
+harlows-surrogate-caregiver-studies,Harlow’s surrogate caregiver studies,哈洛替代母亲研究,Draft
+stroop-colour-naming-experiment,Stroop colour naming experiment,斯特鲁普颜色命名实验,Draft
+ebbinghaus-relearning-studies,Ebbinghaus relearning studies,艾宾浩斯重学实验,Draft
+baddeley-and-hitch-dual-task-research,Baddeley and Hitch dual-task research,巴德利与希奇双任务研究,Draft
+cyberball-ostracism-paradigm,Cyberball ostracism paradigm,网络投球排斥范式,Draft
+stanford-prison-experiment,Stanford Prison Experiment,斯坦福监狱实验,Draft
+test-enhanced-learning-experiments,Test-enhanced learning experiments,测验促进学习实验,Draft
+patient-health-questionnaire,Patient Health Questionnaire-9,患者健康问卷（PHQ-9）,Draft
+generalized-anxiety-disorder-scale,Generalized Anxiety Disorder 7-item scale,广泛性焦虑障碍量表（GAD-7）,Draft
+perceived-stress-scale,Perceived Stress Scale,知觉压力量表,Draft
+adult-adhd-self-report-scale,Adult ADHD Self-Report Scale,成人注意缺陷多动障碍自评量表,Draft
+autism-diagnostic-observation-schedule,Autism Diagnostic Observation Schedule,孤独症（自闭症）诊断观察量表,Draft
+montreal-cognitive-assessment,Montreal Cognitive Assessment,蒙特利尔认知评估量表,Draft
+big-five-inventory-2,Big Five Inventory 2,大五人格量表第二版,Draft
+strengths-and-difficulties-questionnaire,Strengths and Difficulties Questionnaire,长处和困难问卷,Draft
+wechsler-intelligence-scale-for-children,Wechsler Intelligence Scale for Children,韦氏儿童智力量表,Draft
+vineland-adaptive-behavior-scales,Vineland Adaptive Behavior Scales,文兰适应行为量表,Draft
